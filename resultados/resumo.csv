@@ -1,0 +1,7 @@
+scenario,algorithm,searches,success_rate,average_messages,average_nodes,cache_hits
+anel_8,flooding,192,1,6,4.875,0
+anel_8,informed_flooding,192,1,0.875,1.578125,155
+malha_8,flooding,240,1,9.25,5.625,0
+malha_8,informed_flooding,240,1,1.5916666666666666,2.15,191
+hub_8,flooding,192,1,7,6.46875,0
+hub_8,informed_flooding,192,1,0.8020833333333334,1.5104166666666667,154

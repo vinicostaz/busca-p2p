@@ -1,0 +1,1249 @@
+scenario,algorithm,repetition,search,origin,resource,ttl,found,owner,cache_hit,messages,nodes_involved,path
+anel_8,flooding,1,1,n1,r1,6,True,n1,False,0,1,n1
+anel_8,flooding,1,2,n1,r2,6,True,n2,False,3,3,n1 -> n2
+anel_8,flooding,1,3,n1,r3,6,True,n3,False,6,5,n1 -> n2 -> n3
+anel_8,flooding,1,4,n1,r4,6,True,n4,False,9,7,n1 -> n2 -> n3 -> n4
+anel_8,flooding,1,5,n1,r5,6,True,n5,False,12,8,n1 -> n2 -> n3 -> n4 -> n5
+anel_8,flooding,1,6,n1,r6,6,True,n6,False,9,7,n1 -> n8 -> n7 -> n6
+anel_8,flooding,1,7,n1,r7,6,True,n7,False,6,5,n1 -> n8 -> n7
+anel_8,flooding,1,8,n1,r8,6,True,n8,False,3,3,n1 -> n8
+anel_8,flooding,1,9,n2,r1,6,True,n1,False,3,3,n2 -> n1
+anel_8,flooding,1,10,n2,r2,6,True,n2,False,0,1,n2
+anel_8,flooding,1,11,n2,r3,6,True,n3,False,3,3,n2 -> n3
+anel_8,flooding,1,12,n2,r4,6,True,n4,False,6,5,n2 -> n3 -> n4
+anel_8,flooding,1,13,n2,r5,6,True,n5,False,9,7,n2 -> n3 -> n4 -> n5
+anel_8,flooding,1,14,n2,r6,6,True,n6,False,12,8,n2 -> n3 -> n4 -> n5 -> n6
+anel_8,flooding,1,15,n2,r7,6,True,n7,False,9,7,n2 -> n1 -> n8 -> n7
+anel_8,flooding,1,16,n2,r8,6,True,n8,False,6,5,n2 -> n1 -> n8
+anel_8,flooding,1,17,n3,r1,6,True,n1,False,6,5,n3 -> n2 -> n1
+anel_8,flooding,1,18,n3,r2,6,True,n2,False,3,3,n3 -> n2
+anel_8,flooding,1,19,n3,r3,6,True,n3,False,0,1,n3
+anel_8,flooding,1,20,n3,r4,6,True,n4,False,3,3,n3 -> n4
+anel_8,flooding,1,21,n3,r5,6,True,n5,False,6,5,n3 -> n4 -> n5
+anel_8,flooding,1,22,n3,r6,6,True,n6,False,9,7,n3 -> n4 -> n5 -> n6
+anel_8,flooding,1,23,n3,r7,6,True,n7,False,12,8,n3 -> n4 -> n5 -> n6 -> n7
+anel_8,flooding,1,24,n3,r8,6,True,n8,False,9,7,n3 -> n2 -> n1 -> n8
+anel_8,flooding,1,25,n4,r1,6,True,n1,False,9,7,n4 -> n3 -> n2 -> n1
+anel_8,flooding,1,26,n4,r2,6,True,n2,False,6,5,n4 -> n3 -> n2
+anel_8,flooding,1,27,n4,r3,6,True,n3,False,3,3,n4 -> n3
+anel_8,flooding,1,28,n4,r4,6,True,n4,False,0,1,n4
+anel_8,flooding,1,29,n4,r5,6,True,n5,False,3,3,n4 -> n5
+anel_8,flooding,1,30,n4,r6,6,True,n6,False,6,5,n4 -> n5 -> n6
+anel_8,flooding,1,31,n4,r7,6,True,n7,False,9,7,n4 -> n5 -> n6 -> n7
+anel_8,flooding,1,32,n4,r8,6,True,n8,False,12,8,n4 -> n3 -> n2 -> n1 -> n8
+anel_8,flooding,1,33,n5,r1,6,True,n1,False,12,8,n5 -> n4 -> n3 -> n2 -> n1
+anel_8,flooding,1,34,n5,r2,6,True,n2,False,9,7,n5 -> n4 -> n3 -> n2
+anel_8,flooding,1,35,n5,r3,6,True,n3,False,6,5,n5 -> n4 -> n3
+anel_8,flooding,1,36,n5,r4,6,True,n4,False,3,3,n5 -> n4
+anel_8,flooding,1,37,n5,r5,6,True,n5,False,0,1,n5
+anel_8,flooding,1,38,n5,r6,6,True,n6,False,3,3,n5 -> n6
+anel_8,flooding,1,39,n5,r7,6,True,n7,False,6,5,n5 -> n6 -> n7
+anel_8,flooding,1,40,n5,r8,6,True,n8,False,9,7,n5 -> n6 -> n7 -> n8
+anel_8,flooding,1,41,n6,r1,6,True,n1,False,9,7,n6 -> n7 -> n8 -> n1
+anel_8,flooding,1,42,n6,r2,6,True,n2,False,12,8,n6 -> n7 -> n8 -> n1 -> n2
+anel_8,flooding,1,43,n6,r3,6,True,n3,False,9,7,n6 -> n5 -> n4 -> n3
+anel_8,flooding,1,44,n6,r4,6,True,n4,False,6,5,n6 -> n5 -> n4
+anel_8,flooding,1,45,n6,r5,6,True,n5,False,3,3,n6 -> n5
+anel_8,flooding,1,46,n6,r6,6,True,n6,False,0,1,n6
+anel_8,flooding,1,47,n6,r7,6,True,n7,False,3,3,n6 -> n7
+anel_8,flooding,1,48,n6,r8,6,True,n8,False,6,5,n6 -> n7 -> n8
+anel_8,flooding,1,49,n7,r1,6,True,n1,False,6,5,n7 -> n8 -> n1
+anel_8,flooding,1,50,n7,r2,6,True,n2,False,9,7,n7 -> n8 -> n1 -> n2
+anel_8,flooding,1,51,n7,r3,6,True,n3,False,12,8,n7 -> n8 -> n1 -> n2 -> n3
+anel_8,flooding,1,52,n7,r4,6,True,n4,False,9,7,n7 -> n6 -> n5 -> n4
+anel_8,flooding,1,53,n7,r5,6,True,n5,False,6,5,n7 -> n6 -> n5
+anel_8,flooding,1,54,n7,r6,6,True,n6,False,3,3,n7 -> n6
+anel_8,flooding,1,55,n7,r7,6,True,n7,False,0,1,n7
+anel_8,flooding,1,56,n7,r8,6,True,n8,False,3,3,n7 -> n8
+anel_8,flooding,1,57,n8,r1,6,True,n1,False,3,3,n8 -> n1
+anel_8,flooding,1,58,n8,r2,6,True,n2,False,6,5,n8 -> n1 -> n2
+anel_8,flooding,1,59,n8,r3,6,True,n3,False,9,7,n8 -> n1 -> n2 -> n3
+anel_8,flooding,1,60,n8,r4,6,True,n4,False,12,8,n8 -> n1 -> n2 -> n3 -> n4
+anel_8,flooding,1,61,n8,r5,6,True,n5,False,9,7,n8 -> n7 -> n6 -> n5
+anel_8,flooding,1,62,n8,r6,6,True,n6,False,6,5,n8 -> n7 -> n6
+anel_8,flooding,1,63,n8,r7,6,True,n7,False,3,3,n8 -> n7
+anel_8,flooding,1,64,n8,r8,6,True,n8,False,0,1,n8
+anel_8,flooding,2,65,n1,r1,6,True,n1,False,0,1,n1
+anel_8,flooding,2,66,n1,r2,6,True,n2,False,3,3,n1 -> n2
+anel_8,flooding,2,67,n1,r3,6,True,n3,False,6,5,n1 -> n2 -> n3
+anel_8,flooding,2,68,n1,r4,6,True,n4,False,9,7,n1 -> n2 -> n3 -> n4
+anel_8,flooding,2,69,n1,r5,6,True,n5,False,12,8,n1 -> n2 -> n3 -> n4 -> n5
+anel_8,flooding,2,70,n1,r6,6,True,n6,False,9,7,n1 -> n8 -> n7 -> n6
+anel_8,flooding,2,71,n1,r7,6,True,n7,False,6,5,n1 -> n8 -> n7
+anel_8,flooding,2,72,n1,r8,6,True,n8,False,3,3,n1 -> n8
+anel_8,flooding,2,73,n2,r1,6,True,n1,False,3,3,n2 -> n1
+anel_8,flooding,2,74,n2,r2,6,True,n2,False,0,1,n2
+anel_8,flooding,2,75,n2,r3,6,True,n3,False,3,3,n2 -> n3
+anel_8,flooding,2,76,n2,r4,6,True,n4,False,6,5,n2 -> n3 -> n4
+anel_8,flooding,2,77,n2,r5,6,True,n5,False,9,7,n2 -> n3 -> n4 -> n5
+anel_8,flooding,2,78,n2,r6,6,True,n6,False,12,8,n2 -> n3 -> n4 -> n5 -> n6
+anel_8,flooding,2,79,n2,r7,6,True,n7,False,9,7,n2 -> n1 -> n8 -> n7
+anel_8,flooding,2,80,n2,r8,6,True,n8,False,6,5,n2 -> n1 -> n8
+anel_8,flooding,2,81,n3,r1,6,True,n1,False,6,5,n3 -> n2 -> n1
+anel_8,flooding,2,82,n3,r2,6,True,n2,False,3,3,n3 -> n2
+anel_8,flooding,2,83,n3,r3,6,True,n3,False,0,1,n3
+anel_8,flooding,2,84,n3,r4,6,True,n4,False,3,3,n3 -> n4
+anel_8,flooding,2,85,n3,r5,6,True,n5,False,6,5,n3 -> n4 -> n5
+anel_8,flooding,2,86,n3,r6,6,True,n6,False,9,7,n3 -> n4 -> n5 -> n6
+anel_8,flooding,2,87,n3,r7,6,True,n7,False,12,8,n3 -> n4 -> n5 -> n6 -> n7
+anel_8,flooding,2,88,n3,r8,6,True,n8,False,9,7,n3 -> n2 -> n1 -> n8
+anel_8,flooding,2,89,n4,r1,6,True,n1,False,9,7,n4 -> n3 -> n2 -> n1
+anel_8,flooding,2,90,n4,r2,6,True,n2,False,6,5,n4 -> n3 -> n2
+anel_8,flooding,2,91,n4,r3,6,True,n3,False,3,3,n4 -> n3
+anel_8,flooding,2,92,n4,r4,6,True,n4,False,0,1,n4
+anel_8,flooding,2,93,n4,r5,6,True,n5,False,3,3,n4 -> n5
+anel_8,flooding,2,94,n4,r6,6,True,n6,False,6,5,n4 -> n5 -> n6
+anel_8,flooding,2,95,n4,r7,6,True,n7,False,9,7,n4 -> n5 -> n6 -> n7
+anel_8,flooding,2,96,n4,r8,6,True,n8,False,12,8,n4 -> n3 -> n2 -> n1 -> n8
+anel_8,flooding,2,97,n5,r1,6,True,n1,False,12,8,n5 -> n4 -> n3 -> n2 -> n1
+anel_8,flooding,2,98,n5,r2,6,True,n2,False,9,7,n5 -> n4 -> n3 -> n2
+anel_8,flooding,2,99,n5,r3,6,True,n3,False,6,5,n5 -> n4 -> n3
+anel_8,flooding,2,100,n5,r4,6,True,n4,False,3,3,n5 -> n4
+anel_8,flooding,2,101,n5,r5,6,True,n5,False,0,1,n5
+anel_8,flooding,2,102,n5,r6,6,True,n6,False,3,3,n5 -> n6
+anel_8,flooding,2,103,n5,r7,6,True,n7,False,6,5,n5 -> n6 -> n7
+anel_8,flooding,2,104,n5,r8,6,True,n8,False,9,7,n5 -> n6 -> n7 -> n8
+anel_8,flooding,2,105,n6,r1,6,True,n1,False,9,7,n6 -> n7 -> n8 -> n1
+anel_8,flooding,2,106,n6,r2,6,True,n2,False,12,8,n6 -> n7 -> n8 -> n1 -> n2
+anel_8,flooding,2,107,n6,r3,6,True,n3,False,9,7,n6 -> n5 -> n4 -> n3
+anel_8,flooding,2,108,n6,r4,6,True,n4,False,6,5,n6 -> n5 -> n4
+anel_8,flooding,2,109,n6,r5,6,True,n5,False,3,3,n6 -> n5
+anel_8,flooding,2,110,n6,r6,6,True,n6,False,0,1,n6
+anel_8,flooding,2,111,n6,r7,6,True,n7,False,3,3,n6 -> n7
+anel_8,flooding,2,112,n6,r8,6,True,n8,False,6,5,n6 -> n7 -> n8
+anel_8,flooding,2,113,n7,r1,6,True,n1,False,6,5,n7 -> n8 -> n1
+anel_8,flooding,2,114,n7,r2,6,True,n2,False,9,7,n7 -> n8 -> n1 -> n2
+anel_8,flooding,2,115,n7,r3,6,True,n3,False,12,8,n7 -> n8 -> n1 -> n2 -> n3
+anel_8,flooding,2,116,n7,r4,6,True,n4,False,9,7,n7 -> n6 -> n5 -> n4
+anel_8,flooding,2,117,n7,r5,6,True,n5,False,6,5,n7 -> n6 -> n5
+anel_8,flooding,2,118,n7,r6,6,True,n6,False,3,3,n7 -> n6
+anel_8,flooding,2,119,n7,r7,6,True,n7,False,0,1,n7
+anel_8,flooding,2,120,n7,r8,6,True,n8,False,3,3,n7 -> n8
+anel_8,flooding,2,121,n8,r1,6,True,n1,False,3,3,n8 -> n1
+anel_8,flooding,2,122,n8,r2,6,True,n2,False,6,5,n8 -> n1 -> n2
+anel_8,flooding,2,123,n8,r3,6,True,n3,False,9,7,n8 -> n1 -> n2 -> n3
+anel_8,flooding,2,124,n8,r4,6,True,n4,False,12,8,n8 -> n1 -> n2 -> n3 -> n4
+anel_8,flooding,2,125,n8,r5,6,True,n5,False,9,7,n8 -> n7 -> n6 -> n5
+anel_8,flooding,2,126,n8,r6,6,True,n6,False,6,5,n8 -> n7 -> n6
+anel_8,flooding,2,127,n8,r7,6,True,n7,False,3,3,n8 -> n7
+anel_8,flooding,2,128,n8,r8,6,True,n8,False,0,1,n8
+anel_8,flooding,3,129,n1,r1,6,True,n1,False,0,1,n1
+anel_8,flooding,3,130,n1,r2,6,True,n2,False,3,3,n1 -> n2
+anel_8,flooding,3,131,n1,r3,6,True,n3,False,6,5,n1 -> n2 -> n3
+anel_8,flooding,3,132,n1,r4,6,True,n4,False,9,7,n1 -> n2 -> n3 -> n4
+anel_8,flooding,3,133,n1,r5,6,True,n5,False,12,8,n1 -> n2 -> n3 -> n4 -> n5
+anel_8,flooding,3,134,n1,r6,6,True,n6,False,9,7,n1 -> n8 -> n7 -> n6
+anel_8,flooding,3,135,n1,r7,6,True,n7,False,6,5,n1 -> n8 -> n7
+anel_8,flooding,3,136,n1,r8,6,True,n8,False,3,3,n1 -> n8
+anel_8,flooding,3,137,n2,r1,6,True,n1,False,3,3,n2 -> n1
+anel_8,flooding,3,138,n2,r2,6,True,n2,False,0,1,n2
+anel_8,flooding,3,139,n2,r3,6,True,n3,False,3,3,n2 -> n3
+anel_8,flooding,3,140,n2,r4,6,True,n4,False,6,5,n2 -> n3 -> n4
+anel_8,flooding,3,141,n2,r5,6,True,n5,False,9,7,n2 -> n3 -> n4 -> n5
+anel_8,flooding,3,142,n2,r6,6,True,n6,False,12,8,n2 -> n3 -> n4 -> n5 -> n6
+anel_8,flooding,3,143,n2,r7,6,True,n7,False,9,7,n2 -> n1 -> n8 -> n7
+anel_8,flooding,3,144,n2,r8,6,True,n8,False,6,5,n2 -> n1 -> n8
+anel_8,flooding,3,145,n3,r1,6,True,n1,False,6,5,n3 -> n2 -> n1
+anel_8,flooding,3,146,n3,r2,6,True,n2,False,3,3,n3 -> n2
+anel_8,flooding,3,147,n3,r3,6,True,n3,False,0,1,n3
+anel_8,flooding,3,148,n3,r4,6,True,n4,False,3,3,n3 -> n4
+anel_8,flooding,3,149,n3,r5,6,True,n5,False,6,5,n3 -> n4 -> n5
+anel_8,flooding,3,150,n3,r6,6,True,n6,False,9,7,n3 -> n4 -> n5 -> n6
+anel_8,flooding,3,151,n3,r7,6,True,n7,False,12,8,n3 -> n4 -> n5 -> n6 -> n7
+anel_8,flooding,3,152,n3,r8,6,True,n8,False,9,7,n3 -> n2 -> n1 -> n8
+anel_8,flooding,3,153,n4,r1,6,True,n1,False,9,7,n4 -> n3 -> n2 -> n1
+anel_8,flooding,3,154,n4,r2,6,True,n2,False,6,5,n4 -> n3 -> n2
+anel_8,flooding,3,155,n4,r3,6,True,n3,False,3,3,n4 -> n3
+anel_8,flooding,3,156,n4,r4,6,True,n4,False,0,1,n4
+anel_8,flooding,3,157,n4,r5,6,True,n5,False,3,3,n4 -> n5
+anel_8,flooding,3,158,n4,r6,6,True,n6,False,6,5,n4 -> n5 -> n6
+anel_8,flooding,3,159,n4,r7,6,True,n7,False,9,7,n4 -> n5 -> n6 -> n7
+anel_8,flooding,3,160,n4,r8,6,True,n8,False,12,8,n4 -> n3 -> n2 -> n1 -> n8
+anel_8,flooding,3,161,n5,r1,6,True,n1,False,12,8,n5 -> n4 -> n3 -> n2 -> n1
+anel_8,flooding,3,162,n5,r2,6,True,n2,False,9,7,n5 -> n4 -> n3 -> n2
+anel_8,flooding,3,163,n5,r3,6,True,n3,False,6,5,n5 -> n4 -> n3
+anel_8,flooding,3,164,n5,r4,6,True,n4,False,3,3,n5 -> n4
+anel_8,flooding,3,165,n5,r5,6,True,n5,False,0,1,n5
+anel_8,flooding,3,166,n5,r6,6,True,n6,False,3,3,n5 -> n6
+anel_8,flooding,3,167,n5,r7,6,True,n7,False,6,5,n5 -> n6 -> n7
+anel_8,flooding,3,168,n5,r8,6,True,n8,False,9,7,n5 -> n6 -> n7 -> n8
+anel_8,flooding,3,169,n6,r1,6,True,n1,False,9,7,n6 -> n7 -> n8 -> n1
+anel_8,flooding,3,170,n6,r2,6,True,n2,False,12,8,n6 -> n7 -> n8 -> n1 -> n2
+anel_8,flooding,3,171,n6,r3,6,True,n3,False,9,7,n6 -> n5 -> n4 -> n3
+anel_8,flooding,3,172,n6,r4,6,True,n4,False,6,5,n6 -> n5 -> n4
+anel_8,flooding,3,173,n6,r5,6,True,n5,False,3,3,n6 -> n5
+anel_8,flooding,3,174,n6,r6,6,True,n6,False,0,1,n6
+anel_8,flooding,3,175,n6,r7,6,True,n7,False,3,3,n6 -> n7
+anel_8,flooding,3,176,n6,r8,6,True,n8,False,6,5,n6 -> n7 -> n8
+anel_8,flooding,3,177,n7,r1,6,True,n1,False,6,5,n7 -> n8 -> n1
+anel_8,flooding,3,178,n7,r2,6,True,n2,False,9,7,n7 -> n8 -> n1 -> n2
+anel_8,flooding,3,179,n7,r3,6,True,n3,False,12,8,n7 -> n8 -> n1 -> n2 -> n3
+anel_8,flooding,3,180,n7,r4,6,True,n4,False,9,7,n7 -> n6 -> n5 -> n4
+anel_8,flooding,3,181,n7,r5,6,True,n5,False,6,5,n7 -> n6 -> n5
+anel_8,flooding,3,182,n7,r6,6,True,n6,False,3,3,n7 -> n6
+anel_8,flooding,3,183,n7,r7,6,True,n7,False,0,1,n7
+anel_8,flooding,3,184,n7,r8,6,True,n8,False,3,3,n7 -> n8
+anel_8,flooding,3,185,n8,r1,6,True,n1,False,3,3,n8 -> n1
+anel_8,flooding,3,186,n8,r2,6,True,n2,False,6,5,n8 -> n1 -> n2
+anel_8,flooding,3,187,n8,r3,6,True,n3,False,9,7,n8 -> n1 -> n2 -> n3
+anel_8,flooding,3,188,n8,r4,6,True,n4,False,12,8,n8 -> n1 -> n2 -> n3 -> n4
+anel_8,flooding,3,189,n8,r5,6,True,n5,False,9,7,n8 -> n7 -> n6 -> n5
+anel_8,flooding,3,190,n8,r6,6,True,n6,False,6,5,n8 -> n7 -> n6
+anel_8,flooding,3,191,n8,r7,6,True,n7,False,3,3,n8 -> n7
+anel_8,flooding,3,192,n8,r8,6,True,n8,False,0,1,n8
+anel_8,informed_flooding,1,1,n1,r1,6,True,n1,False,0,1,n1
+anel_8,informed_flooding,1,2,n1,r2,6,True,n2,False,3,3,n1 -> n2
+anel_8,informed_flooding,1,3,n1,r3,6,True,n3,False,6,5,n1 -> n2 -> n3
+anel_8,informed_flooding,1,4,n1,r4,6,True,n4,False,9,7,n1 -> n2 -> n3 -> n4
+anel_8,informed_flooding,1,5,n1,r5,6,True,n5,False,12,8,n1 -> n2 -> n3 -> n4 -> n5
+anel_8,informed_flooding,1,6,n1,r6,6,True,n6,False,9,7,n1 -> n8 -> n7 -> n6
+anel_8,informed_flooding,1,7,n1,r7,6,True,n7,False,6,5,n1 -> n8 -> n7
+anel_8,informed_flooding,1,8,n1,r8,6,True,n8,False,3,3,n1 -> n8
+anel_8,informed_flooding,1,9,n2,r1,6,True,n1,False,3,3,n2 -> n1
+anel_8,informed_flooding,1,10,n2,r2,6,True,n2,False,0,1,n2
+anel_8,informed_flooding,1,11,n2,r3,6,True,n3,True,0,1,n2
+anel_8,informed_flooding,1,12,n2,r4,6,True,n4,True,0,1,n2
+anel_8,informed_flooding,1,13,n2,r5,6,True,n5,True,0,1,n2
+anel_8,informed_flooding,1,14,n2,r6,6,True,n6,True,3,3,n2 -> n1
+anel_8,informed_flooding,1,15,n2,r7,6,True,n7,True,3,3,n2 -> n1
+anel_8,informed_flooding,1,16,n2,r8,6,True,n8,True,3,3,n2 -> n1
+anel_8,informed_flooding,1,17,n3,r1,6,True,n1,True,3,3,n3 -> n2
+anel_8,informed_flooding,1,18,n3,r2,6,True,n2,False,3,3,n3 -> n2
+anel_8,informed_flooding,1,19,n3,r3,6,True,n3,False,0,1,n3
+anel_8,informed_flooding,1,20,n3,r4,6,True,n4,True,0,1,n3
+anel_8,informed_flooding,1,21,n3,r5,6,True,n5,True,0,1,n3
+anel_8,informed_flooding,1,22,n3,r6,6,True,n6,True,3,3,n3 -> n2
+anel_8,informed_flooding,1,23,n3,r7,6,True,n7,True,3,3,n3 -> n2
+anel_8,informed_flooding,1,24,n3,r8,6,True,n8,True,3,3,n3 -> n2
+anel_8,informed_flooding,1,25,n4,r1,6,True,n1,True,3,3,n4 -> n3
+anel_8,informed_flooding,1,26,n4,r2,6,True,n2,True,3,3,n4 -> n3
+anel_8,informed_flooding,1,27,n4,r3,6,True,n3,False,3,3,n4 -> n3
+anel_8,informed_flooding,1,28,n4,r4,6,True,n4,False,0,1,n4
+anel_8,informed_flooding,1,29,n4,r5,6,True,n5,True,0,1,n4
+anel_8,informed_flooding,1,30,n4,r6,6,True,n6,True,3,3,n4 -> n3
+anel_8,informed_flooding,1,31,n4,r7,6,True,n7,True,3,3,n4 -> n3
+anel_8,informed_flooding,1,32,n4,r8,6,True,n8,True,3,3,n4 -> n3
+anel_8,informed_flooding,1,33,n5,r1,6,True,n1,True,3,3,n5 -> n4
+anel_8,informed_flooding,1,34,n5,r2,6,True,n2,True,3,3,n5 -> n4
+anel_8,informed_flooding,1,35,n5,r3,6,True,n3,True,3,3,n5 -> n4
+anel_8,informed_flooding,1,36,n5,r4,6,True,n4,False,3,3,n5 -> n4
+anel_8,informed_flooding,1,37,n5,r5,6,True,n5,False,0,1,n5
+anel_8,informed_flooding,1,38,n5,r6,6,True,n6,True,3,3,n5 -> n4
+anel_8,informed_flooding,1,39,n5,r7,6,True,n7,True,3,3,n5 -> n4
+anel_8,informed_flooding,1,40,n5,r8,6,True,n8,True,3,3,n5 -> n4
+anel_8,informed_flooding,1,41,n6,r1,6,True,n1,True,3,3,n6 -> n5
+anel_8,informed_flooding,1,42,n6,r2,6,True,n2,True,3,3,n6 -> n5
+anel_8,informed_flooding,1,43,n6,r3,6,True,n3,True,3,3,n6 -> n5
+anel_8,informed_flooding,1,44,n6,r4,6,True,n4,True,3,3,n6 -> n5
+anel_8,informed_flooding,1,45,n6,r5,6,True,n5,False,3,3,n6 -> n5
+anel_8,informed_flooding,1,46,n6,r6,6,True,n6,False,0,1,n6
+anel_8,informed_flooding,1,47,n6,r7,6,True,n7,True,3,3,n6 -> n5
+anel_8,informed_flooding,1,48,n6,r8,6,True,n8,True,3,3,n6 -> n5
+anel_8,informed_flooding,1,49,n7,r1,6,True,n1,True,3,3,n7 -> n6
+anel_8,informed_flooding,1,50,n7,r2,6,True,n2,True,3,3,n7 -> n6
+anel_8,informed_flooding,1,51,n7,r3,6,True,n3,True,3,3,n7 -> n6
+anel_8,informed_flooding,1,52,n7,r4,6,True,n4,True,3,3,n7 -> n6
+anel_8,informed_flooding,1,53,n7,r5,6,True,n5,True,3,3,n7 -> n6
+anel_8,informed_flooding,1,54,n7,r6,6,True,n6,True,0,1,n7
+anel_8,informed_flooding,1,55,n7,r7,6,True,n7,False,0,1,n7
+anel_8,informed_flooding,1,56,n7,r8,6,True,n8,True,3,3,n7 -> n6
+anel_8,informed_flooding,1,57,n8,r1,6,True,n1,False,3,3,n8 -> n1
+anel_8,informed_flooding,1,58,n8,r2,6,True,n2,True,3,3,n8 -> n1
+anel_8,informed_flooding,1,59,n8,r3,6,True,n3,True,3,3,n8 -> n1
+anel_8,informed_flooding,1,60,n8,r4,6,True,n4,True,3,3,n8 -> n1
+anel_8,informed_flooding,1,61,n8,r5,6,True,n5,True,3,3,n8 -> n1
+anel_8,informed_flooding,1,62,n8,r6,6,True,n6,True,0,1,n8
+anel_8,informed_flooding,1,63,n8,r7,6,True,n7,True,0,1,n8
+anel_8,informed_flooding,1,64,n8,r8,6,True,n8,False,0,1,n8
+anel_8,informed_flooding,2,65,n1,r1,6,True,n1,False,0,1,n1
+anel_8,informed_flooding,2,66,n1,r2,6,True,n2,True,0,1,n1
+anel_8,informed_flooding,2,67,n1,r3,6,True,n3,True,0,1,n1
+anel_8,informed_flooding,2,68,n1,r4,6,True,n4,True,0,1,n1
+anel_8,informed_flooding,2,69,n1,r5,6,True,n5,True,0,1,n1
+anel_8,informed_flooding,2,70,n1,r6,6,True,n6,True,0,1,n1
+anel_8,informed_flooding,2,71,n1,r7,6,True,n7,True,0,1,n1
+anel_8,informed_flooding,2,72,n1,r8,6,True,n8,True,0,1,n1
+anel_8,informed_flooding,2,73,n2,r1,6,True,n1,True,0,1,n2
+anel_8,informed_flooding,2,74,n2,r2,6,True,n2,False,0,1,n2
+anel_8,informed_flooding,2,75,n2,r3,6,True,n3,True,0,1,n2
+anel_8,informed_flooding,2,76,n2,r4,6,True,n4,True,0,1,n2
+anel_8,informed_flooding,2,77,n2,r5,6,True,n5,True,0,1,n2
+anel_8,informed_flooding,2,78,n2,r6,6,True,n6,True,0,1,n2
+anel_8,informed_flooding,2,79,n2,r7,6,True,n7,True,0,1,n2
+anel_8,informed_flooding,2,80,n2,r8,6,True,n8,True,0,1,n2
+anel_8,informed_flooding,2,81,n3,r1,6,True,n1,True,0,1,n3
+anel_8,informed_flooding,2,82,n3,r2,6,True,n2,True,0,1,n3
+anel_8,informed_flooding,2,83,n3,r3,6,True,n3,False,0,1,n3
+anel_8,informed_flooding,2,84,n3,r4,6,True,n4,True,0,1,n3
+anel_8,informed_flooding,2,85,n3,r5,6,True,n5,True,0,1,n3
+anel_8,informed_flooding,2,86,n3,r6,6,True,n6,True,0,1,n3
+anel_8,informed_flooding,2,87,n3,r7,6,True,n7,True,0,1,n3
+anel_8,informed_flooding,2,88,n3,r8,6,True,n8,True,0,1,n3
+anel_8,informed_flooding,2,89,n4,r1,6,True,n1,True,0,1,n4
+anel_8,informed_flooding,2,90,n4,r2,6,True,n2,True,0,1,n4
+anel_8,informed_flooding,2,91,n4,r3,6,True,n3,True,0,1,n4
+anel_8,informed_flooding,2,92,n4,r4,6,True,n4,False,0,1,n4
+anel_8,informed_flooding,2,93,n4,r5,6,True,n5,True,0,1,n4
+anel_8,informed_flooding,2,94,n4,r6,6,True,n6,True,0,1,n4
+anel_8,informed_flooding,2,95,n4,r7,6,True,n7,True,0,1,n4
+anel_8,informed_flooding,2,96,n4,r8,6,True,n8,True,0,1,n4
+anel_8,informed_flooding,2,97,n5,r1,6,True,n1,True,0,1,n5
+anel_8,informed_flooding,2,98,n5,r2,6,True,n2,True,0,1,n5
+anel_8,informed_flooding,2,99,n5,r3,6,True,n3,True,0,1,n5
+anel_8,informed_flooding,2,100,n5,r4,6,True,n4,True,0,1,n5
+anel_8,informed_flooding,2,101,n5,r5,6,True,n5,False,0,1,n5
+anel_8,informed_flooding,2,102,n5,r6,6,True,n6,True,0,1,n5
+anel_8,informed_flooding,2,103,n5,r7,6,True,n7,True,0,1,n5
+anel_8,informed_flooding,2,104,n5,r8,6,True,n8,True,0,1,n5
+anel_8,informed_flooding,2,105,n6,r1,6,True,n1,True,0,1,n6
+anel_8,informed_flooding,2,106,n6,r2,6,True,n2,True,0,1,n6
+anel_8,informed_flooding,2,107,n6,r3,6,True,n3,True,0,1,n6
+anel_8,informed_flooding,2,108,n6,r4,6,True,n4,True,0,1,n6
+anel_8,informed_flooding,2,109,n6,r5,6,True,n5,True,0,1,n6
+anel_8,informed_flooding,2,110,n6,r6,6,True,n6,False,0,1,n6
+anel_8,informed_flooding,2,111,n6,r7,6,True,n7,True,0,1,n6
+anel_8,informed_flooding,2,112,n6,r8,6,True,n8,True,0,1,n6
+anel_8,informed_flooding,2,113,n7,r1,6,True,n1,True,0,1,n7
+anel_8,informed_flooding,2,114,n7,r2,6,True,n2,True,0,1,n7
+anel_8,informed_flooding,2,115,n7,r3,6,True,n3,True,0,1,n7
+anel_8,informed_flooding,2,116,n7,r4,6,True,n4,True,0,1,n7
+anel_8,informed_flooding,2,117,n7,r5,6,True,n5,True,0,1,n7
+anel_8,informed_flooding,2,118,n7,r6,6,True,n6,True,0,1,n7
+anel_8,informed_flooding,2,119,n7,r7,6,True,n7,False,0,1,n7
+anel_8,informed_flooding,2,120,n7,r8,6,True,n8,True,0,1,n7
+anel_8,informed_flooding,2,121,n8,r1,6,True,n1,True,0,1,n8
+anel_8,informed_flooding,2,122,n8,r2,6,True,n2,True,0,1,n8
+anel_8,informed_flooding,2,123,n8,r3,6,True,n3,True,0,1,n8
+anel_8,informed_flooding,2,124,n8,r4,6,True,n4,True,0,1,n8
+anel_8,informed_flooding,2,125,n8,r5,6,True,n5,True,0,1,n8
+anel_8,informed_flooding,2,126,n8,r6,6,True,n6,True,0,1,n8
+anel_8,informed_flooding,2,127,n8,r7,6,True,n7,True,0,1,n8
+anel_8,informed_flooding,2,128,n8,r8,6,True,n8,False,0,1,n8
+anel_8,informed_flooding,3,129,n1,r1,6,True,n1,False,0,1,n1
+anel_8,informed_flooding,3,130,n1,r2,6,True,n2,True,0,1,n1
+anel_8,informed_flooding,3,131,n1,r3,6,True,n3,True,0,1,n1
+anel_8,informed_flooding,3,132,n1,r4,6,True,n4,True,0,1,n1
+anel_8,informed_flooding,3,133,n1,r5,6,True,n5,True,0,1,n1
+anel_8,informed_flooding,3,134,n1,r6,6,True,n6,True,0,1,n1
+anel_8,informed_flooding,3,135,n1,r7,6,True,n7,True,0,1,n1
+anel_8,informed_flooding,3,136,n1,r8,6,True,n8,True,0,1,n1
+anel_8,informed_flooding,3,137,n2,r1,6,True,n1,True,0,1,n2
+anel_8,informed_flooding,3,138,n2,r2,6,True,n2,False,0,1,n2
+anel_8,informed_flooding,3,139,n2,r3,6,True,n3,True,0,1,n2
+anel_8,informed_flooding,3,140,n2,r4,6,True,n4,True,0,1,n2
+anel_8,informed_flooding,3,141,n2,r5,6,True,n5,True,0,1,n2
+anel_8,informed_flooding,3,142,n2,r6,6,True,n6,True,0,1,n2
+anel_8,informed_flooding,3,143,n2,r7,6,True,n7,True,0,1,n2
+anel_8,informed_flooding,3,144,n2,r8,6,True,n8,True,0,1,n2
+anel_8,informed_flooding,3,145,n3,r1,6,True,n1,True,0,1,n3
+anel_8,informed_flooding,3,146,n3,r2,6,True,n2,True,0,1,n3
+anel_8,informed_flooding,3,147,n3,r3,6,True,n3,False,0,1,n3
+anel_8,informed_flooding,3,148,n3,r4,6,True,n4,True,0,1,n3
+anel_8,informed_flooding,3,149,n3,r5,6,True,n5,True,0,1,n3
+anel_8,informed_flooding,3,150,n3,r6,6,True,n6,True,0,1,n3
+anel_8,informed_flooding,3,151,n3,r7,6,True,n7,True,0,1,n3
+anel_8,informed_flooding,3,152,n3,r8,6,True,n8,True,0,1,n3
+anel_8,informed_flooding,3,153,n4,r1,6,True,n1,True,0,1,n4
+anel_8,informed_flooding,3,154,n4,r2,6,True,n2,True,0,1,n4
+anel_8,informed_flooding,3,155,n4,r3,6,True,n3,True,0,1,n4
+anel_8,informed_flooding,3,156,n4,r4,6,True,n4,False,0,1,n4
+anel_8,informed_flooding,3,157,n4,r5,6,True,n5,True,0,1,n4
+anel_8,informed_flooding,3,158,n4,r6,6,True,n6,True,0,1,n4
+anel_8,informed_flooding,3,159,n4,r7,6,True,n7,True,0,1,n4
+anel_8,informed_flooding,3,160,n4,r8,6,True,n8,True,0,1,n4
+anel_8,informed_flooding,3,161,n5,r1,6,True,n1,True,0,1,n5
+anel_8,informed_flooding,3,162,n5,r2,6,True,n2,True,0,1,n5
+anel_8,informed_flooding,3,163,n5,r3,6,True,n3,True,0,1,n5
+anel_8,informed_flooding,3,164,n5,r4,6,True,n4,True,0,1,n5
+anel_8,informed_flooding,3,165,n5,r5,6,True,n5,False,0,1,n5
+anel_8,informed_flooding,3,166,n5,r6,6,True,n6,True,0,1,n5
+anel_8,informed_flooding,3,167,n5,r7,6,True,n7,True,0,1,n5
+anel_8,informed_flooding,3,168,n5,r8,6,True,n8,True,0,1,n5
+anel_8,informed_flooding,3,169,n6,r1,6,True,n1,True,0,1,n6
+anel_8,informed_flooding,3,170,n6,r2,6,True,n2,True,0,1,n6
+anel_8,informed_flooding,3,171,n6,r3,6,True,n3,True,0,1,n6
+anel_8,informed_flooding,3,172,n6,r4,6,True,n4,True,0,1,n6
+anel_8,informed_flooding,3,173,n6,r5,6,True,n5,True,0,1,n6
+anel_8,informed_flooding,3,174,n6,r6,6,True,n6,False,0,1,n6
+anel_8,informed_flooding,3,175,n6,r7,6,True,n7,True,0,1,n6
+anel_8,informed_flooding,3,176,n6,r8,6,True,n8,True,0,1,n6
+anel_8,informed_flooding,3,177,n7,r1,6,True,n1,True,0,1,n7
+anel_8,informed_flooding,3,178,n7,r2,6,True,n2,True,0,1,n7
+anel_8,informed_flooding,3,179,n7,r3,6,True,n3,True,0,1,n7
+anel_8,informed_flooding,3,180,n7,r4,6,True,n4,True,0,1,n7
+anel_8,informed_flooding,3,181,n7,r5,6,True,n5,True,0,1,n7
+anel_8,informed_flooding,3,182,n7,r6,6,True,n6,True,0,1,n7
+anel_8,informed_flooding,3,183,n7,r7,6,True,n7,False,0,1,n7
+anel_8,informed_flooding,3,184,n7,r8,6,True,n8,True,0,1,n7
+anel_8,informed_flooding,3,185,n8,r1,6,True,n1,True,0,1,n8
+anel_8,informed_flooding,3,186,n8,r2,6,True,n2,True,0,1,n8
+anel_8,informed_flooding,3,187,n8,r3,6,True,n3,True,0,1,n8
+anel_8,informed_flooding,3,188,n8,r4,6,True,n4,True,0,1,n8
+anel_8,informed_flooding,3,189,n8,r5,6,True,n5,True,0,1,n8
+anel_8,informed_flooding,3,190,n8,r6,6,True,n6,True,0,1,n8
+anel_8,informed_flooding,3,191,n8,r7,6,True,n7,True,0,1,n8
+anel_8,informed_flooding,3,192,n8,r8,6,True,n8,False,0,1,n8
+malha_8,flooding,1,1,n1,r1,6,True,n1,False,0,1,n1
+malha_8,flooding,1,2,n1,r10,6,True,n5,False,18,8,n1 -> n3 -> n5
+malha_8,flooding,1,3,n1,r2,6,True,n2,False,5,5,n1 -> n2
+malha_8,flooding,1,4,n1,r3,6,True,n3,False,5,5,n1 -> n3
+malha_8,flooding,1,5,n1,r4,6,True,n4,False,18,8,n1 -> n2 -> n4
+malha_8,flooding,1,6,n1,r5,6,True,n5,False,18,8,n1 -> n3 -> n5
+malha_8,flooding,1,7,n1,r6,6,True,n6,False,18,8,n1 -> n7 -> n6
+malha_8,flooding,1,8,n1,r7,6,True,n7,False,5,5,n1 -> n7
+malha_8,flooding,1,9,n1,r8,6,True,n8,False,5,5,n1 -> n8
+malha_8,flooding,1,10,n1,r9,6,True,n1,False,0,1,n1
+malha_8,flooding,1,11,n2,r1,6,True,n1,False,5,5,n2 -> n1
+malha_8,flooding,1,12,n2,r10,6,True,n5,False,18,8,n2 -> n3 -> n5
+malha_8,flooding,1,13,n2,r2,6,True,n2,False,0,1,n2
+malha_8,flooding,1,14,n2,r3,6,True,n3,False,5,5,n2 -> n3
+malha_8,flooding,1,15,n2,r4,6,True,n4,False,5,5,n2 -> n4
+malha_8,flooding,1,16,n2,r5,6,True,n5,False,18,8,n2 -> n3 -> n5
+malha_8,flooding,1,17,n2,r6,6,True,n6,False,18,8,n2 -> n4 -> n6
+malha_8,flooding,1,18,n2,r7,6,True,n7,False,18,8,n2 -> n1 -> n7
+malha_8,flooding,1,19,n2,r8,6,True,n8,False,5,5,n2 -> n8
+malha_8,flooding,1,20,n2,r9,6,True,n1,False,5,5,n2 -> n1
+malha_8,flooding,1,21,n3,r1,6,True,n1,False,5,5,n3 -> n1
+malha_8,flooding,1,22,n3,r10,6,True,n5,False,5,5,n3 -> n5
+malha_8,flooding,1,23,n3,r2,6,True,n2,False,5,5,n3 -> n2
+malha_8,flooding,1,24,n3,r3,6,True,n3,False,0,1,n3
+malha_8,flooding,1,25,n3,r4,6,True,n4,False,5,5,n3 -> n4
+malha_8,flooding,1,26,n3,r5,6,True,n5,False,5,5,n3 -> n5
+malha_8,flooding,1,27,n3,r6,6,True,n6,False,18,8,n3 -> n4 -> n6
+malha_8,flooding,1,28,n3,r7,6,True,n7,False,18,8,n3 -> n1 -> n7
+malha_8,flooding,1,29,n3,r8,6,True,n8,False,18,8,n3 -> n1 -> n8
+malha_8,flooding,1,30,n3,r9,6,True,n1,False,5,5,n3 -> n1
+malha_8,flooding,1,31,n4,r1,6,True,n1,False,18,8,n4 -> n2 -> n1
+malha_8,flooding,1,32,n4,r10,6,True,n5,False,5,5,n4 -> n5
+malha_8,flooding,1,33,n4,r2,6,True,n2,False,5,5,n4 -> n2
+malha_8,flooding,1,34,n4,r3,6,True,n3,False,5,5,n4 -> n3
+malha_8,flooding,1,35,n4,r4,6,True,n4,False,0,1,n4
+malha_8,flooding,1,36,n4,r5,6,True,n5,False,5,5,n4 -> n5
+malha_8,flooding,1,37,n4,r6,6,True,n6,False,5,5,n4 -> n6
+malha_8,flooding,1,38,n4,r7,6,True,n7,False,18,8,n4 -> n5 -> n7
+malha_8,flooding,1,39,n4,r8,6,True,n8,False,18,8,n4 -> n2 -> n8
+malha_8,flooding,1,40,n4,r9,6,True,n1,False,18,8,n4 -> n2 -> n1
+malha_8,flooding,1,41,n5,r1,6,True,n1,False,18,8,n5 -> n3 -> n1
+malha_8,flooding,1,42,n5,r10,6,True,n5,False,0,1,n5
+malha_8,flooding,1,43,n5,r2,6,True,n2,False,18,8,n5 -> n3 -> n2
+malha_8,flooding,1,44,n5,r3,6,True,n3,False,5,5,n5 -> n3
+malha_8,flooding,1,45,n5,r4,6,True,n4,False,5,5,n5 -> n4
+malha_8,flooding,1,46,n5,r5,6,True,n5,False,0,1,n5
+malha_8,flooding,1,47,n5,r6,6,True,n6,False,5,5,n5 -> n6
+malha_8,flooding,1,48,n5,r7,6,True,n7,False,5,5,n5 -> n7
+malha_8,flooding,1,49,n5,r8,6,True,n8,False,18,8,n5 -> n6 -> n8
+malha_8,flooding,1,50,n5,r9,6,True,n1,False,18,8,n5 -> n3 -> n1
+malha_8,flooding,1,51,n6,r1,6,True,n1,False,18,8,n6 -> n7 -> n1
+malha_8,flooding,1,52,n6,r10,6,True,n5,False,5,5,n6 -> n5
+malha_8,flooding,1,53,n6,r2,6,True,n2,False,18,8,n6 -> n4 -> n2
+malha_8,flooding,1,54,n6,r3,6,True,n3,False,18,8,n6 -> n4 -> n3
+malha_8,flooding,1,55,n6,r4,6,True,n4,False,5,5,n6 -> n4
+malha_8,flooding,1,56,n6,r5,6,True,n5,False,5,5,n6 -> n5
+malha_8,flooding,1,57,n6,r6,6,True,n6,False,0,1,n6
+malha_8,flooding,1,58,n6,r7,6,True,n7,False,5,5,n6 -> n7
+malha_8,flooding,1,59,n6,r8,6,True,n8,False,5,5,n6 -> n8
+malha_8,flooding,1,60,n6,r9,6,True,n1,False,18,8,n6 -> n7 -> n1
+malha_8,flooding,1,61,n7,r1,6,True,n1,False,5,5,n7 -> n1
+malha_8,flooding,1,62,n7,r10,6,True,n5,False,5,5,n7 -> n5
+malha_8,flooding,1,63,n7,r2,6,True,n2,False,18,8,n7 -> n1 -> n2
+malha_8,flooding,1,64,n7,r3,6,True,n3,False,18,8,n7 -> n1 -> n3
+malha_8,flooding,1,65,n7,r4,6,True,n4,False,18,8,n7 -> n5 -> n4
+malha_8,flooding,1,66,n7,r5,6,True,n5,False,5,5,n7 -> n5
+malha_8,flooding,1,67,n7,r6,6,True,n6,False,5,5,n7 -> n6
+malha_8,flooding,1,68,n7,r7,6,True,n7,False,0,1,n7
+malha_8,flooding,1,69,n7,r8,6,True,n8,False,5,5,n7 -> n8
+malha_8,flooding,1,70,n7,r9,6,True,n1,False,5,5,n7 -> n1
+malha_8,flooding,1,71,n8,r1,6,True,n1,False,5,5,n8 -> n1
+malha_8,flooding,1,72,n8,r10,6,True,n5,False,18,8,n8 -> n6 -> n5
+malha_8,flooding,1,73,n8,r2,6,True,n2,False,5,5,n8 -> n2
+malha_8,flooding,1,74,n8,r3,6,True,n3,False,18,8,n8 -> n1 -> n3
+malha_8,flooding,1,75,n8,r4,6,True,n4,False,18,8,n8 -> n2 -> n4
+malha_8,flooding,1,76,n8,r5,6,True,n5,False,18,8,n8 -> n6 -> n5
+malha_8,flooding,1,77,n8,r6,6,True,n6,False,5,5,n8 -> n6
+malha_8,flooding,1,78,n8,r7,6,True,n7,False,5,5,n8 -> n7
+malha_8,flooding,1,79,n8,r8,6,True,n8,False,0,1,n8
+malha_8,flooding,1,80,n8,r9,6,True,n1,False,5,5,n8 -> n1
+malha_8,flooding,2,81,n1,r1,6,True,n1,False,0,1,n1
+malha_8,flooding,2,82,n1,r10,6,True,n5,False,18,8,n1 -> n3 -> n5
+malha_8,flooding,2,83,n1,r2,6,True,n2,False,5,5,n1 -> n2
+malha_8,flooding,2,84,n1,r3,6,True,n3,False,5,5,n1 -> n3
+malha_8,flooding,2,85,n1,r4,6,True,n4,False,18,8,n1 -> n2 -> n4
+malha_8,flooding,2,86,n1,r5,6,True,n5,False,18,8,n1 -> n3 -> n5
+malha_8,flooding,2,87,n1,r6,6,True,n6,False,18,8,n1 -> n7 -> n6
+malha_8,flooding,2,88,n1,r7,6,True,n7,False,5,5,n1 -> n7
+malha_8,flooding,2,89,n1,r8,6,True,n8,False,5,5,n1 -> n8
+malha_8,flooding,2,90,n1,r9,6,True,n1,False,0,1,n1
+malha_8,flooding,2,91,n2,r1,6,True,n1,False,5,5,n2 -> n1
+malha_8,flooding,2,92,n2,r10,6,True,n5,False,18,8,n2 -> n3 -> n5
+malha_8,flooding,2,93,n2,r2,6,True,n2,False,0,1,n2
+malha_8,flooding,2,94,n2,r3,6,True,n3,False,5,5,n2 -> n3
+malha_8,flooding,2,95,n2,r4,6,True,n4,False,5,5,n2 -> n4
+malha_8,flooding,2,96,n2,r5,6,True,n5,False,18,8,n2 -> n3 -> n5
+malha_8,flooding,2,97,n2,r6,6,True,n6,False,18,8,n2 -> n4 -> n6
+malha_8,flooding,2,98,n2,r7,6,True,n7,False,18,8,n2 -> n1 -> n7
+malha_8,flooding,2,99,n2,r8,6,True,n8,False,5,5,n2 -> n8
+malha_8,flooding,2,100,n2,r9,6,True,n1,False,5,5,n2 -> n1
+malha_8,flooding,2,101,n3,r1,6,True,n1,False,5,5,n3 -> n1
+malha_8,flooding,2,102,n3,r10,6,True,n5,False,5,5,n3 -> n5
+malha_8,flooding,2,103,n3,r2,6,True,n2,False,5,5,n3 -> n2
+malha_8,flooding,2,104,n3,r3,6,True,n3,False,0,1,n3
+malha_8,flooding,2,105,n3,r4,6,True,n4,False,5,5,n3 -> n4
+malha_8,flooding,2,106,n3,r5,6,True,n5,False,5,5,n3 -> n5
+malha_8,flooding,2,107,n3,r6,6,True,n6,False,18,8,n3 -> n4 -> n6
+malha_8,flooding,2,108,n3,r7,6,True,n7,False,18,8,n3 -> n1 -> n7
+malha_8,flooding,2,109,n3,r8,6,True,n8,False,18,8,n3 -> n1 -> n8
+malha_8,flooding,2,110,n3,r9,6,True,n1,False,5,5,n3 -> n1
+malha_8,flooding,2,111,n4,r1,6,True,n1,False,18,8,n4 -> n2 -> n1
+malha_8,flooding,2,112,n4,r10,6,True,n5,False,5,5,n4 -> n5
+malha_8,flooding,2,113,n4,r2,6,True,n2,False,5,5,n4 -> n2
+malha_8,flooding,2,114,n4,r3,6,True,n3,False,5,5,n4 -> n3
+malha_8,flooding,2,115,n4,r4,6,True,n4,False,0,1,n4
+malha_8,flooding,2,116,n4,r5,6,True,n5,False,5,5,n4 -> n5
+malha_8,flooding,2,117,n4,r6,6,True,n6,False,5,5,n4 -> n6
+malha_8,flooding,2,118,n4,r7,6,True,n7,False,18,8,n4 -> n5 -> n7
+malha_8,flooding,2,119,n4,r8,6,True,n8,False,18,8,n4 -> n2 -> n8
+malha_8,flooding,2,120,n4,r9,6,True,n1,False,18,8,n4 -> n2 -> n1
+malha_8,flooding,2,121,n5,r1,6,True,n1,False,18,8,n5 -> n3 -> n1
+malha_8,flooding,2,122,n5,r10,6,True,n5,False,0,1,n5
+malha_8,flooding,2,123,n5,r2,6,True,n2,False,18,8,n5 -> n3 -> n2
+malha_8,flooding,2,124,n5,r3,6,True,n3,False,5,5,n5 -> n3
+malha_8,flooding,2,125,n5,r4,6,True,n4,False,5,5,n5 -> n4
+malha_8,flooding,2,126,n5,r5,6,True,n5,False,0,1,n5
+malha_8,flooding,2,127,n5,r6,6,True,n6,False,5,5,n5 -> n6
+malha_8,flooding,2,128,n5,r7,6,True,n7,False,5,5,n5 -> n7
+malha_8,flooding,2,129,n5,r8,6,True,n8,False,18,8,n5 -> n6 -> n8
+malha_8,flooding,2,130,n5,r9,6,True,n1,False,18,8,n5 -> n3 -> n1
+malha_8,flooding,2,131,n6,r1,6,True,n1,False,18,8,n6 -> n7 -> n1
+malha_8,flooding,2,132,n6,r10,6,True,n5,False,5,5,n6 -> n5
+malha_8,flooding,2,133,n6,r2,6,True,n2,False,18,8,n6 -> n4 -> n2
+malha_8,flooding,2,134,n6,r3,6,True,n3,False,18,8,n6 -> n4 -> n3
+malha_8,flooding,2,135,n6,r4,6,True,n4,False,5,5,n6 -> n4
+malha_8,flooding,2,136,n6,r5,6,True,n5,False,5,5,n6 -> n5
+malha_8,flooding,2,137,n6,r6,6,True,n6,False,0,1,n6
+malha_8,flooding,2,138,n6,r7,6,True,n7,False,5,5,n6 -> n7
+malha_8,flooding,2,139,n6,r8,6,True,n8,False,5,5,n6 -> n8
+malha_8,flooding,2,140,n6,r9,6,True,n1,False,18,8,n6 -> n7 -> n1
+malha_8,flooding,2,141,n7,r1,6,True,n1,False,5,5,n7 -> n1
+malha_8,flooding,2,142,n7,r10,6,True,n5,False,5,5,n7 -> n5
+malha_8,flooding,2,143,n7,r2,6,True,n2,False,18,8,n7 -> n1 -> n2
+malha_8,flooding,2,144,n7,r3,6,True,n3,False,18,8,n7 -> n1 -> n3
+malha_8,flooding,2,145,n7,r4,6,True,n4,False,18,8,n7 -> n5 -> n4
+malha_8,flooding,2,146,n7,r5,6,True,n5,False,5,5,n7 -> n5
+malha_8,flooding,2,147,n7,r6,6,True,n6,False,5,5,n7 -> n6
+malha_8,flooding,2,148,n7,r7,6,True,n7,False,0,1,n7
+malha_8,flooding,2,149,n7,r8,6,True,n8,False,5,5,n7 -> n8
+malha_8,flooding,2,150,n7,r9,6,True,n1,False,5,5,n7 -> n1
+malha_8,flooding,2,151,n8,r1,6,True,n1,False,5,5,n8 -> n1
+malha_8,flooding,2,152,n8,r10,6,True,n5,False,18,8,n8 -> n6 -> n5
+malha_8,flooding,2,153,n8,r2,6,True,n2,False,5,5,n8 -> n2
+malha_8,flooding,2,154,n8,r3,6,True,n3,False,18,8,n8 -> n1 -> n3
+malha_8,flooding,2,155,n8,r4,6,True,n4,False,18,8,n8 -> n2 -> n4
+malha_8,flooding,2,156,n8,r5,6,True,n5,False,18,8,n8 -> n6 -> n5
+malha_8,flooding,2,157,n8,r6,6,True,n6,False,5,5,n8 -> n6
+malha_8,flooding,2,158,n8,r7,6,True,n7,False,5,5,n8 -> n7
+malha_8,flooding,2,159,n8,r8,6,True,n8,False,0,1,n8
+malha_8,flooding,2,160,n8,r9,6,True,n1,False,5,5,n8 -> n1
+malha_8,flooding,3,161,n1,r1,6,True,n1,False,0,1,n1
+malha_8,flooding,3,162,n1,r10,6,True,n5,False,18,8,n1 -> n3 -> n5
+malha_8,flooding,3,163,n1,r2,6,True,n2,False,5,5,n1 -> n2
+malha_8,flooding,3,164,n1,r3,6,True,n3,False,5,5,n1 -> n3
+malha_8,flooding,3,165,n1,r4,6,True,n4,False,18,8,n1 -> n2 -> n4
+malha_8,flooding,3,166,n1,r5,6,True,n5,False,18,8,n1 -> n3 -> n5
+malha_8,flooding,3,167,n1,r6,6,True,n6,False,18,8,n1 -> n7 -> n6
+malha_8,flooding,3,168,n1,r7,6,True,n7,False,5,5,n1 -> n7
+malha_8,flooding,3,169,n1,r8,6,True,n8,False,5,5,n1 -> n8
+malha_8,flooding,3,170,n1,r9,6,True,n1,False,0,1,n1
+malha_8,flooding,3,171,n2,r1,6,True,n1,False,5,5,n2 -> n1
+malha_8,flooding,3,172,n2,r10,6,True,n5,False,18,8,n2 -> n3 -> n5
+malha_8,flooding,3,173,n2,r2,6,True,n2,False,0,1,n2
+malha_8,flooding,3,174,n2,r3,6,True,n3,False,5,5,n2 -> n3
+malha_8,flooding,3,175,n2,r4,6,True,n4,False,5,5,n2 -> n4
+malha_8,flooding,3,176,n2,r5,6,True,n5,False,18,8,n2 -> n3 -> n5
+malha_8,flooding,3,177,n2,r6,6,True,n6,False,18,8,n2 -> n4 -> n6
+malha_8,flooding,3,178,n2,r7,6,True,n7,False,18,8,n2 -> n1 -> n7
+malha_8,flooding,3,179,n2,r8,6,True,n8,False,5,5,n2 -> n8
+malha_8,flooding,3,180,n2,r9,6,True,n1,False,5,5,n2 -> n1
+malha_8,flooding,3,181,n3,r1,6,True,n1,False,5,5,n3 -> n1
+malha_8,flooding,3,182,n3,r10,6,True,n5,False,5,5,n3 -> n5
+malha_8,flooding,3,183,n3,r2,6,True,n2,False,5,5,n3 -> n2
+malha_8,flooding,3,184,n3,r3,6,True,n3,False,0,1,n3
+malha_8,flooding,3,185,n3,r4,6,True,n4,False,5,5,n3 -> n4
+malha_8,flooding,3,186,n3,r5,6,True,n5,False,5,5,n3 -> n5
+malha_8,flooding,3,187,n3,r6,6,True,n6,False,18,8,n3 -> n4 -> n6
+malha_8,flooding,3,188,n3,r7,6,True,n7,False,18,8,n3 -> n1 -> n7
+malha_8,flooding,3,189,n3,r8,6,True,n8,False,18,8,n3 -> n1 -> n8
+malha_8,flooding,3,190,n3,r9,6,True,n1,False,5,5,n3 -> n1
+malha_8,flooding,3,191,n4,r1,6,True,n1,False,18,8,n4 -> n2 -> n1
+malha_8,flooding,3,192,n4,r10,6,True,n5,False,5,5,n4 -> n5
+malha_8,flooding,3,193,n4,r2,6,True,n2,False,5,5,n4 -> n2
+malha_8,flooding,3,194,n4,r3,6,True,n3,False,5,5,n4 -> n3
+malha_8,flooding,3,195,n4,r4,6,True,n4,False,0,1,n4
+malha_8,flooding,3,196,n4,r5,6,True,n5,False,5,5,n4 -> n5
+malha_8,flooding,3,197,n4,r6,6,True,n6,False,5,5,n4 -> n6
+malha_8,flooding,3,198,n4,r7,6,True,n7,False,18,8,n4 -> n5 -> n7
+malha_8,flooding,3,199,n4,r8,6,True,n8,False,18,8,n4 -> n2 -> n8
+malha_8,flooding,3,200,n4,r9,6,True,n1,False,18,8,n4 -> n2 -> n1
+malha_8,flooding,3,201,n5,r1,6,True,n1,False,18,8,n5 -> n3 -> n1
+malha_8,flooding,3,202,n5,r10,6,True,n5,False,0,1,n5
+malha_8,flooding,3,203,n5,r2,6,True,n2,False,18,8,n5 -> n3 -> n2
+malha_8,flooding,3,204,n5,r3,6,True,n3,False,5,5,n5 -> n3
+malha_8,flooding,3,205,n5,r4,6,True,n4,False,5,5,n5 -> n4
+malha_8,flooding,3,206,n5,r5,6,True,n5,False,0,1,n5
+malha_8,flooding,3,207,n5,r6,6,True,n6,False,5,5,n5 -> n6
+malha_8,flooding,3,208,n5,r7,6,True,n7,False,5,5,n5 -> n7
+malha_8,flooding,3,209,n5,r8,6,True,n8,False,18,8,n5 -> n6 -> n8
+malha_8,flooding,3,210,n5,r9,6,True,n1,False,18,8,n5 -> n3 -> n1
+malha_8,flooding,3,211,n6,r1,6,True,n1,False,18,8,n6 -> n7 -> n1
+malha_8,flooding,3,212,n6,r10,6,True,n5,False,5,5,n6 -> n5
+malha_8,flooding,3,213,n6,r2,6,True,n2,False,18,8,n6 -> n4 -> n2
+malha_8,flooding,3,214,n6,r3,6,True,n3,False,18,8,n6 -> n4 -> n3
+malha_8,flooding,3,215,n6,r4,6,True,n4,False,5,5,n6 -> n4
+malha_8,flooding,3,216,n6,r5,6,True,n5,False,5,5,n6 -> n5
+malha_8,flooding,3,217,n6,r6,6,True,n6,False,0,1,n6
+malha_8,flooding,3,218,n6,r7,6,True,n7,False,5,5,n6 -> n7
+malha_8,flooding,3,219,n6,r8,6,True,n8,False,5,5,n6 -> n8
+malha_8,flooding,3,220,n6,r9,6,True,n1,False,18,8,n6 -> n7 -> n1
+malha_8,flooding,3,221,n7,r1,6,True,n1,False,5,5,n7 -> n1
+malha_8,flooding,3,222,n7,r10,6,True,n5,False,5,5,n7 -> n5
+malha_8,flooding,3,223,n7,r2,6,True,n2,False,18,8,n7 -> n1 -> n2
+malha_8,flooding,3,224,n7,r3,6,True,n3,False,18,8,n7 -> n1 -> n3
+malha_8,flooding,3,225,n7,r4,6,True,n4,False,18,8,n7 -> n5 -> n4
+malha_8,flooding,3,226,n7,r5,6,True,n5,False,5,5,n7 -> n5
+malha_8,flooding,3,227,n7,r6,6,True,n6,False,5,5,n7 -> n6
+malha_8,flooding,3,228,n7,r7,6,True,n7,False,0,1,n7
+malha_8,flooding,3,229,n7,r8,6,True,n8,False,5,5,n7 -> n8
+malha_8,flooding,3,230,n7,r9,6,True,n1,False,5,5,n7 -> n1
+malha_8,flooding,3,231,n8,r1,6,True,n1,False,5,5,n8 -> n1
+malha_8,flooding,3,232,n8,r10,6,True,n5,False,18,8,n8 -> n6 -> n5
+malha_8,flooding,3,233,n8,r2,6,True,n2,False,5,5,n8 -> n2
+malha_8,flooding,3,234,n8,r3,6,True,n3,False,18,8,n8 -> n1 -> n3
+malha_8,flooding,3,235,n8,r4,6,True,n4,False,18,8,n8 -> n2 -> n4
+malha_8,flooding,3,236,n8,r5,6,True,n5,False,18,8,n8 -> n6 -> n5
+malha_8,flooding,3,237,n8,r6,6,True,n6,False,5,5,n8 -> n6
+malha_8,flooding,3,238,n8,r7,6,True,n7,False,5,5,n8 -> n7
+malha_8,flooding,3,239,n8,r8,6,True,n8,False,0,1,n8
+malha_8,flooding,3,240,n8,r9,6,True,n1,False,5,5,n8 -> n1
+malha_8,informed_flooding,1,1,n1,r1,6,True,n1,False,0,1,n1
+malha_8,informed_flooding,1,2,n1,r10,6,True,n5,False,18,8,n1 -> n3 -> n5
+malha_8,informed_flooding,1,3,n1,r2,6,True,n2,False,5,5,n1 -> n2
+malha_8,informed_flooding,1,4,n1,r3,6,True,n3,False,5,5,n1 -> n3
+malha_8,informed_flooding,1,5,n1,r4,6,True,n4,False,18,8,n1 -> n2 -> n4
+malha_8,informed_flooding,1,6,n1,r5,6,True,n5,False,18,8,n1 -> n3 -> n5
+malha_8,informed_flooding,1,7,n1,r6,6,True,n6,False,18,8,n1 -> n7 -> n6
+malha_8,informed_flooding,1,8,n1,r7,6,True,n7,False,5,5,n1 -> n7
+malha_8,informed_flooding,1,9,n1,r8,6,True,n8,False,5,5,n1 -> n8
+malha_8,informed_flooding,1,10,n1,r9,6,True,n1,False,0,1,n1
+malha_8,informed_flooding,1,11,n2,r1,6,True,n1,False,5,5,n2 -> n1
+malha_8,informed_flooding,1,12,n2,r10,6,True,n5,True,5,5,n2 -> n1
+malha_8,informed_flooding,1,13,n2,r2,6,True,n2,False,0,1,n2
+malha_8,informed_flooding,1,14,n2,r3,6,True,n3,True,5,5,n2 -> n1
+malha_8,informed_flooding,1,15,n2,r4,6,True,n4,True,0,1,n2
+malha_8,informed_flooding,1,16,n2,r5,6,True,n5,True,5,5,n2 -> n1
+malha_8,informed_flooding,1,17,n2,r6,6,True,n6,True,5,5,n2 -> n1
+malha_8,informed_flooding,1,18,n2,r7,6,True,n7,True,5,5,n2 -> n1
+malha_8,informed_flooding,1,19,n2,r8,6,True,n8,True,5,5,n2 -> n1
+malha_8,informed_flooding,1,20,n2,r9,6,True,n1,False,5,5,n2 -> n1
+malha_8,informed_flooding,1,21,n3,r1,6,True,n1,False,5,5,n3 -> n1
+malha_8,informed_flooding,1,22,n3,r10,6,True,n5,True,0,1,n3
+malha_8,informed_flooding,1,23,n3,r2,6,True,n2,True,5,5,n3 -> n1
+malha_8,informed_flooding,1,24,n3,r3,6,True,n3,False,0,1,n3
+malha_8,informed_flooding,1,25,n3,r4,6,True,n4,True,5,5,n3 -> n1
+malha_8,informed_flooding,1,26,n3,r5,6,True,n5,True,0,1,n3
+malha_8,informed_flooding,1,27,n3,r6,6,True,n6,True,5,5,n3 -> n1
+malha_8,informed_flooding,1,28,n3,r7,6,True,n7,True,5,5,n3 -> n1
+malha_8,informed_flooding,1,29,n3,r8,6,True,n8,True,5,5,n3 -> n1
+malha_8,informed_flooding,1,30,n3,r9,6,True,n1,False,5,5,n3 -> n1
+malha_8,informed_flooding,1,31,n4,r1,6,True,n1,True,5,5,n4 -> n2
+malha_8,informed_flooding,1,32,n4,r10,6,True,n5,True,5,5,n4 -> n2
+malha_8,informed_flooding,1,33,n4,r2,6,True,n2,False,5,5,n4 -> n2
+malha_8,informed_flooding,1,34,n4,r3,6,True,n3,True,5,5,n4 -> n2
+malha_8,informed_flooding,1,35,n4,r4,6,True,n4,False,0,1,n4
+malha_8,informed_flooding,1,36,n4,r5,6,True,n5,True,5,5,n4 -> n2
+malha_8,informed_flooding,1,37,n4,r6,6,True,n6,True,5,5,n4 -> n2
+malha_8,informed_flooding,1,38,n4,r7,6,True,n7,True,5,5,n4 -> n2
+malha_8,informed_flooding,1,39,n4,r8,6,True,n8,True,5,5,n4 -> n2
+malha_8,informed_flooding,1,40,n4,r9,6,True,n1,True,5,5,n4 -> n2
+malha_8,informed_flooding,1,41,n5,r1,6,True,n1,True,5,5,n5 -> n3
+malha_8,informed_flooding,1,42,n5,r10,6,True,n5,False,0,1,n5
+malha_8,informed_flooding,1,43,n5,r2,6,True,n2,True,5,5,n5 -> n3
+malha_8,informed_flooding,1,44,n5,r3,6,True,n3,False,5,5,n5 -> n3
+malha_8,informed_flooding,1,45,n5,r4,6,True,n4,True,5,5,n5 -> n3
+malha_8,informed_flooding,1,46,n5,r5,6,True,n5,False,0,1,n5
+malha_8,informed_flooding,1,47,n5,r6,6,True,n6,True,5,5,n5 -> n3
+malha_8,informed_flooding,1,48,n5,r7,6,True,n7,True,5,5,n5 -> n3
+malha_8,informed_flooding,1,49,n5,r8,6,True,n8,True,5,5,n5 -> n3
+malha_8,informed_flooding,1,50,n5,r9,6,True,n1,True,5,5,n5 -> n3
+malha_8,informed_flooding,1,51,n6,r1,6,True,n1,True,5,5,n6 -> n4
+malha_8,informed_flooding,1,52,n6,r10,6,True,n5,True,5,5,n6 -> n4
+malha_8,informed_flooding,1,53,n6,r2,6,True,n2,True,5,5,n6 -> n4
+malha_8,informed_flooding,1,54,n6,r3,6,True,n3,True,5,5,n6 -> n4
+malha_8,informed_flooding,1,55,n6,r4,6,True,n4,False,5,5,n6 -> n4
+malha_8,informed_flooding,1,56,n6,r5,6,True,n5,True,5,5,n6 -> n4
+malha_8,informed_flooding,1,57,n6,r6,6,True,n6,False,0,1,n6
+malha_8,informed_flooding,1,58,n6,r7,6,True,n7,True,5,5,n6 -> n4
+malha_8,informed_flooding,1,59,n6,r8,6,True,n8,True,5,5,n6 -> n4
+malha_8,informed_flooding,1,60,n6,r9,6,True,n1,True,5,5,n6 -> n4
+malha_8,informed_flooding,1,61,n7,r1,6,True,n1,False,5,5,n7 -> n1
+malha_8,informed_flooding,1,62,n7,r10,6,True,n5,True,5,5,n7 -> n1
+malha_8,informed_flooding,1,63,n7,r2,6,True,n2,True,5,5,n7 -> n1
+malha_8,informed_flooding,1,64,n7,r3,6,True,n3,True,5,5,n7 -> n1
+malha_8,informed_flooding,1,65,n7,r4,6,True,n4,True,5,5,n7 -> n1
+malha_8,informed_flooding,1,66,n7,r5,6,True,n5,True,5,5,n7 -> n1
+malha_8,informed_flooding,1,67,n7,r6,6,True,n6,True,0,1,n7
+malha_8,informed_flooding,1,68,n7,r7,6,True,n7,False,0,1,n7
+malha_8,informed_flooding,1,69,n7,r8,6,True,n8,True,5,5,n7 -> n1
+malha_8,informed_flooding,1,70,n7,r9,6,True,n1,False,5,5,n7 -> n1
+malha_8,informed_flooding,1,71,n8,r1,6,True,n1,False,5,5,n8 -> n1
+malha_8,informed_flooding,1,72,n8,r10,6,True,n5,True,5,5,n8 -> n1
+malha_8,informed_flooding,1,73,n8,r2,6,True,n2,True,5,5,n8 -> n1
+malha_8,informed_flooding,1,74,n8,r3,6,True,n3,True,5,5,n8 -> n1
+malha_8,informed_flooding,1,75,n8,r4,6,True,n4,True,5,5,n8 -> n1
+malha_8,informed_flooding,1,76,n8,r5,6,True,n5,True,5,5,n8 -> n1
+malha_8,informed_flooding,1,77,n8,r6,6,True,n6,True,5,5,n8 -> n1
+malha_8,informed_flooding,1,78,n8,r7,6,True,n7,True,5,5,n8 -> n1
+malha_8,informed_flooding,1,79,n8,r8,6,True,n8,False,0,1,n8
+malha_8,informed_flooding,1,80,n8,r9,6,True,n1,False,5,5,n8 -> n1
+malha_8,informed_flooding,2,81,n1,r1,6,True,n1,False,0,1,n1
+malha_8,informed_flooding,2,82,n1,r10,6,True,n5,True,0,1,n1
+malha_8,informed_flooding,2,83,n1,r2,6,True,n2,True,0,1,n1
+malha_8,informed_flooding,2,84,n1,r3,6,True,n3,True,0,1,n1
+malha_8,informed_flooding,2,85,n1,r4,6,True,n4,True,0,1,n1
+malha_8,informed_flooding,2,86,n1,r5,6,True,n5,True,0,1,n1
+malha_8,informed_flooding,2,87,n1,r6,6,True,n6,True,0,1,n1
+malha_8,informed_flooding,2,88,n1,r7,6,True,n7,True,0,1,n1
+malha_8,informed_flooding,2,89,n1,r8,6,True,n8,True,0,1,n1
+malha_8,informed_flooding,2,90,n1,r9,6,True,n1,False,0,1,n1
+malha_8,informed_flooding,2,91,n2,r1,6,True,n1,True,0,1,n2
+malha_8,informed_flooding,2,92,n2,r10,6,True,n5,True,0,1,n2
+malha_8,informed_flooding,2,93,n2,r2,6,True,n2,False,0,1,n2
+malha_8,informed_flooding,2,94,n2,r3,6,True,n3,True,0,1,n2
+malha_8,informed_flooding,2,95,n2,r4,6,True,n4,True,0,1,n2
+malha_8,informed_flooding,2,96,n2,r5,6,True,n5,True,0,1,n2
+malha_8,informed_flooding,2,97,n2,r6,6,True,n6,True,0,1,n2
+malha_8,informed_flooding,2,98,n2,r7,6,True,n7,True,0,1,n2
+malha_8,informed_flooding,2,99,n2,r8,6,True,n8,True,0,1,n2
+malha_8,informed_flooding,2,100,n2,r9,6,True,n1,True,0,1,n2
+malha_8,informed_flooding,2,101,n3,r1,6,True,n1,True,0,1,n3
+malha_8,informed_flooding,2,102,n3,r10,6,True,n5,True,0,1,n3
+malha_8,informed_flooding,2,103,n3,r2,6,True,n2,True,0,1,n3
+malha_8,informed_flooding,2,104,n3,r3,6,True,n3,False,0,1,n3
+malha_8,informed_flooding,2,105,n3,r4,6,True,n4,True,0,1,n3
+malha_8,informed_flooding,2,106,n3,r5,6,True,n5,True,0,1,n3
+malha_8,informed_flooding,2,107,n3,r6,6,True,n6,True,0,1,n3
+malha_8,informed_flooding,2,108,n3,r7,6,True,n7,True,0,1,n3
+malha_8,informed_flooding,2,109,n3,r8,6,True,n8,True,0,1,n3
+malha_8,informed_flooding,2,110,n3,r9,6,True,n1,True,0,1,n3
+malha_8,informed_flooding,2,111,n4,r1,6,True,n1,True,0,1,n4
+malha_8,informed_flooding,2,112,n4,r10,6,True,n5,True,0,1,n4
+malha_8,informed_flooding,2,113,n4,r2,6,True,n2,True,0,1,n4
+malha_8,informed_flooding,2,114,n4,r3,6,True,n3,True,0,1,n4
+malha_8,informed_flooding,2,115,n4,r4,6,True,n4,False,0,1,n4
+malha_8,informed_flooding,2,116,n4,r5,6,True,n5,True,0,1,n4
+malha_8,informed_flooding,2,117,n4,r6,6,True,n6,True,0,1,n4
+malha_8,informed_flooding,2,118,n4,r7,6,True,n7,True,0,1,n4
+malha_8,informed_flooding,2,119,n4,r8,6,True,n8,True,0,1,n4
+malha_8,informed_flooding,2,120,n4,r9,6,True,n1,True,0,1,n4
+malha_8,informed_flooding,2,121,n5,r1,6,True,n1,True,0,1,n5
+malha_8,informed_flooding,2,122,n5,r10,6,True,n5,False,0,1,n5
+malha_8,informed_flooding,2,123,n5,r2,6,True,n2,True,0,1,n5
+malha_8,informed_flooding,2,124,n5,r3,6,True,n3,True,0,1,n5
+malha_8,informed_flooding,2,125,n5,r4,6,True,n4,True,0,1,n5
+malha_8,informed_flooding,2,126,n5,r5,6,True,n5,False,0,1,n5
+malha_8,informed_flooding,2,127,n5,r6,6,True,n6,True,0,1,n5
+malha_8,informed_flooding,2,128,n5,r7,6,True,n7,True,0,1,n5
+malha_8,informed_flooding,2,129,n5,r8,6,True,n8,True,0,1,n5
+malha_8,informed_flooding,2,130,n5,r9,6,True,n1,True,0,1,n5
+malha_8,informed_flooding,2,131,n6,r1,6,True,n1,True,0,1,n6
+malha_8,informed_flooding,2,132,n6,r10,6,True,n5,True,0,1,n6
+malha_8,informed_flooding,2,133,n6,r2,6,True,n2,True,0,1,n6
+malha_8,informed_flooding,2,134,n6,r3,6,True,n3,True,0,1,n6
+malha_8,informed_flooding,2,135,n6,r4,6,True,n4,True,0,1,n6
+malha_8,informed_flooding,2,136,n6,r5,6,True,n5,True,0,1,n6
+malha_8,informed_flooding,2,137,n6,r6,6,True,n6,False,0,1,n6
+malha_8,informed_flooding,2,138,n6,r7,6,True,n7,True,0,1,n6
+malha_8,informed_flooding,2,139,n6,r8,6,True,n8,True,0,1,n6
+malha_8,informed_flooding,2,140,n6,r9,6,True,n1,True,0,1,n6
+malha_8,informed_flooding,2,141,n7,r1,6,True,n1,True,0,1,n7
+malha_8,informed_flooding,2,142,n7,r10,6,True,n5,True,0,1,n7
+malha_8,informed_flooding,2,143,n7,r2,6,True,n2,True,0,1,n7
+malha_8,informed_flooding,2,144,n7,r3,6,True,n3,True,0,1,n7
+malha_8,informed_flooding,2,145,n7,r4,6,True,n4,True,0,1,n7
+malha_8,informed_flooding,2,146,n7,r5,6,True,n5,True,0,1,n7
+malha_8,informed_flooding,2,147,n7,r6,6,True,n6,True,0,1,n7
+malha_8,informed_flooding,2,148,n7,r7,6,True,n7,False,0,1,n7
+malha_8,informed_flooding,2,149,n7,r8,6,True,n8,True,0,1,n7
+malha_8,informed_flooding,2,150,n7,r9,6,True,n1,True,0,1,n7
+malha_8,informed_flooding,2,151,n8,r1,6,True,n1,True,0,1,n8
+malha_8,informed_flooding,2,152,n8,r10,6,True,n5,True,0,1,n8
+malha_8,informed_flooding,2,153,n8,r2,6,True,n2,True,0,1,n8
+malha_8,informed_flooding,2,154,n8,r3,6,True,n3,True,0,1,n8
+malha_8,informed_flooding,2,155,n8,r4,6,True,n4,True,0,1,n8
+malha_8,informed_flooding,2,156,n8,r5,6,True,n5,True,0,1,n8
+malha_8,informed_flooding,2,157,n8,r6,6,True,n6,True,0,1,n8
+malha_8,informed_flooding,2,158,n8,r7,6,True,n7,True,0,1,n8
+malha_8,informed_flooding,2,159,n8,r8,6,True,n8,False,0,1,n8
+malha_8,informed_flooding,2,160,n8,r9,6,True,n1,True,0,1,n8
+malha_8,informed_flooding,3,161,n1,r1,6,True,n1,False,0,1,n1
+malha_8,informed_flooding,3,162,n1,r10,6,True,n5,True,0,1,n1
+malha_8,informed_flooding,3,163,n1,r2,6,True,n2,True,0,1,n1
+malha_8,informed_flooding,3,164,n1,r3,6,True,n3,True,0,1,n1
+malha_8,informed_flooding,3,165,n1,r4,6,True,n4,True,0,1,n1
+malha_8,informed_flooding,3,166,n1,r5,6,True,n5,True,0,1,n1
+malha_8,informed_flooding,3,167,n1,r6,6,True,n6,True,0,1,n1
+malha_8,informed_flooding,3,168,n1,r7,6,True,n7,True,0,1,n1
+malha_8,informed_flooding,3,169,n1,r8,6,True,n8,True,0,1,n1
+malha_8,informed_flooding,3,170,n1,r9,6,True,n1,False,0,1,n1
+malha_8,informed_flooding,3,171,n2,r1,6,True,n1,True,0,1,n2
+malha_8,informed_flooding,3,172,n2,r10,6,True,n5,True,0,1,n2
+malha_8,informed_flooding,3,173,n2,r2,6,True,n2,False,0,1,n2
+malha_8,informed_flooding,3,174,n2,r3,6,True,n3,True,0,1,n2
+malha_8,informed_flooding,3,175,n2,r4,6,True,n4,True,0,1,n2
+malha_8,informed_flooding,3,176,n2,r5,6,True,n5,True,0,1,n2
+malha_8,informed_flooding,3,177,n2,r6,6,True,n6,True,0,1,n2
+malha_8,informed_flooding,3,178,n2,r7,6,True,n7,True,0,1,n2
+malha_8,informed_flooding,3,179,n2,r8,6,True,n8,True,0,1,n2
+malha_8,informed_flooding,3,180,n2,r9,6,True,n1,True,0,1,n2
+malha_8,informed_flooding,3,181,n3,r1,6,True,n1,True,0,1,n3
+malha_8,informed_flooding,3,182,n3,r10,6,True,n5,True,0,1,n3
+malha_8,informed_flooding,3,183,n3,r2,6,True,n2,True,0,1,n3
+malha_8,informed_flooding,3,184,n3,r3,6,True,n3,False,0,1,n3
+malha_8,informed_flooding,3,185,n3,r4,6,True,n4,True,0,1,n3
+malha_8,informed_flooding,3,186,n3,r5,6,True,n5,True,0,1,n3
+malha_8,informed_flooding,3,187,n3,r6,6,True,n6,True,0,1,n3
+malha_8,informed_flooding,3,188,n3,r7,6,True,n7,True,0,1,n3
+malha_8,informed_flooding,3,189,n3,r8,6,True,n8,True,0,1,n3
+malha_8,informed_flooding,3,190,n3,r9,6,True,n1,True,0,1,n3
+malha_8,informed_flooding,3,191,n4,r1,6,True,n1,True,0,1,n4
+malha_8,informed_flooding,3,192,n4,r10,6,True,n5,True,0,1,n4
+malha_8,informed_flooding,3,193,n4,r2,6,True,n2,True,0,1,n4
+malha_8,informed_flooding,3,194,n4,r3,6,True,n3,True,0,1,n4
+malha_8,informed_flooding,3,195,n4,r4,6,True,n4,False,0,1,n4
+malha_8,informed_flooding,3,196,n4,r5,6,True,n5,True,0,1,n4
+malha_8,informed_flooding,3,197,n4,r6,6,True,n6,True,0,1,n4
+malha_8,informed_flooding,3,198,n4,r7,6,True,n7,True,0,1,n4
+malha_8,informed_flooding,3,199,n4,r8,6,True,n8,True,0,1,n4
+malha_8,informed_flooding,3,200,n4,r9,6,True,n1,True,0,1,n4
+malha_8,informed_flooding,3,201,n5,r1,6,True,n1,True,0,1,n5
+malha_8,informed_flooding,3,202,n5,r10,6,True,n5,False,0,1,n5
+malha_8,informed_flooding,3,203,n5,r2,6,True,n2,True,0,1,n5
+malha_8,informed_flooding,3,204,n5,r3,6,True,n3,True,0,1,n5
+malha_8,informed_flooding,3,205,n5,r4,6,True,n4,True,0,1,n5
+malha_8,informed_flooding,3,206,n5,r5,6,True,n5,False,0,1,n5
+malha_8,informed_flooding,3,207,n5,r6,6,True,n6,True,0,1,n5
+malha_8,informed_flooding,3,208,n5,r7,6,True,n7,True,0,1,n5
+malha_8,informed_flooding,3,209,n5,r8,6,True,n8,True,0,1,n5
+malha_8,informed_flooding,3,210,n5,r9,6,True,n1,True,0,1,n5
+malha_8,informed_flooding,3,211,n6,r1,6,True,n1,True,0,1,n6
+malha_8,informed_flooding,3,212,n6,r10,6,True,n5,True,0,1,n6
+malha_8,informed_flooding,3,213,n6,r2,6,True,n2,True,0,1,n6
+malha_8,informed_flooding,3,214,n6,r3,6,True,n3,True,0,1,n6
+malha_8,informed_flooding,3,215,n6,r4,6,True,n4,True,0,1,n6
+malha_8,informed_flooding,3,216,n6,r5,6,True,n5,True,0,1,n6
+malha_8,informed_flooding,3,217,n6,r6,6,True,n6,False,0,1,n6
+malha_8,informed_flooding,3,218,n6,r7,6,True,n7,True,0,1,n6
+malha_8,informed_flooding,3,219,n6,r8,6,True,n8,True,0,1,n6
+malha_8,informed_flooding,3,220,n6,r9,6,True,n1,True,0,1,n6
+malha_8,informed_flooding,3,221,n7,r1,6,True,n1,True,0,1,n7
+malha_8,informed_flooding,3,222,n7,r10,6,True,n5,True,0,1,n7
+malha_8,informed_flooding,3,223,n7,r2,6,True,n2,True,0,1,n7
+malha_8,informed_flooding,3,224,n7,r3,6,True,n3,True,0,1,n7
+malha_8,informed_flooding,3,225,n7,r4,6,True,n4,True,0,1,n7
+malha_8,informed_flooding,3,226,n7,r5,6,True,n5,True,0,1,n7
+malha_8,informed_flooding,3,227,n7,r6,6,True,n6,True,0,1,n7
+malha_8,informed_flooding,3,228,n7,r7,6,True,n7,False,0,1,n7
+malha_8,informed_flooding,3,229,n7,r8,6,True,n8,True,0,1,n7
+malha_8,informed_flooding,3,230,n7,r9,6,True,n1,True,0,1,n7
+malha_8,informed_flooding,3,231,n8,r1,6,True,n1,True,0,1,n8
+malha_8,informed_flooding,3,232,n8,r10,6,True,n5,True,0,1,n8
+malha_8,informed_flooding,3,233,n8,r2,6,True,n2,True,0,1,n8
+malha_8,informed_flooding,3,234,n8,r3,6,True,n3,True,0,1,n8
+malha_8,informed_flooding,3,235,n8,r4,6,True,n4,True,0,1,n8
+malha_8,informed_flooding,3,236,n8,r5,6,True,n5,True,0,1,n8
+malha_8,informed_flooding,3,237,n8,r6,6,True,n6,True,0,1,n8
+malha_8,informed_flooding,3,238,n8,r7,6,True,n7,True,0,1,n8
+malha_8,informed_flooding,3,239,n8,r8,6,True,n8,False,0,1,n8
+malha_8,informed_flooding,3,240,n8,r9,6,True,n1,True,0,1,n8
+hub_8,flooding,1,1,hub,indice,6,True,hub,False,0,1,hub
+hub_8,flooding,1,2,hub,r1,6,True,n1,False,8,8,hub -> n1
+hub_8,flooding,1,3,hub,r2,6,True,n2,False,8,8,hub -> n2
+hub_8,flooding,1,4,hub,r3,6,True,n3,False,8,8,hub -> n3
+hub_8,flooding,1,5,hub,r4,6,True,n4,False,8,8,hub -> n4
+hub_8,flooding,1,6,hub,r5,6,True,n5,False,8,8,hub -> n5
+hub_8,flooding,1,7,hub,r6,6,True,n6,False,8,8,hub -> n6
+hub_8,flooding,1,8,hub,r7,6,True,n7,False,8,8,hub -> n7
+hub_8,flooding,1,9,n1,indice,6,True,hub,False,2,2,n1 -> hub
+hub_8,flooding,1,10,n1,r1,6,True,n1,False,0,1,n1
+hub_8,flooding,1,11,n1,r2,6,True,n2,False,9,8,n1 -> hub -> n2
+hub_8,flooding,1,12,n1,r3,6,True,n3,False,9,8,n1 -> hub -> n3
+hub_8,flooding,1,13,n1,r4,6,True,n4,False,9,8,n1 -> hub -> n4
+hub_8,flooding,1,14,n1,r5,6,True,n5,False,9,8,n1 -> hub -> n5
+hub_8,flooding,1,15,n1,r6,6,True,n6,False,9,8,n1 -> hub -> n6
+hub_8,flooding,1,16,n1,r7,6,True,n7,False,9,8,n1 -> hub -> n7
+hub_8,flooding,1,17,n2,indice,6,True,hub,False,2,2,n2 -> hub
+hub_8,flooding,1,18,n2,r1,6,True,n1,False,9,8,n2 -> hub -> n1
+hub_8,flooding,1,19,n2,r2,6,True,n2,False,0,1,n2
+hub_8,flooding,1,20,n2,r3,6,True,n3,False,9,8,n2 -> hub -> n3
+hub_8,flooding,1,21,n2,r4,6,True,n4,False,9,8,n2 -> hub -> n4
+hub_8,flooding,1,22,n2,r5,6,True,n5,False,9,8,n2 -> hub -> n5
+hub_8,flooding,1,23,n2,r6,6,True,n6,False,9,8,n2 -> hub -> n6
+hub_8,flooding,1,24,n2,r7,6,True,n7,False,9,8,n2 -> hub -> n7
+hub_8,flooding,1,25,n3,indice,6,True,hub,False,2,2,n3 -> hub
+hub_8,flooding,1,26,n3,r1,6,True,n1,False,9,8,n3 -> hub -> n1
+hub_8,flooding,1,27,n3,r2,6,True,n2,False,9,8,n3 -> hub -> n2
+hub_8,flooding,1,28,n3,r3,6,True,n3,False,0,1,n3
+hub_8,flooding,1,29,n3,r4,6,True,n4,False,9,8,n3 -> hub -> n4
+hub_8,flooding,1,30,n3,r5,6,True,n5,False,9,8,n3 -> hub -> n5
+hub_8,flooding,1,31,n3,r6,6,True,n6,False,9,8,n3 -> hub -> n6
+hub_8,flooding,1,32,n3,r7,6,True,n7,False,9,8,n3 -> hub -> n7
+hub_8,flooding,1,33,n4,indice,6,True,hub,False,2,2,n4 -> hub
+hub_8,flooding,1,34,n4,r1,6,True,n1,False,9,8,n4 -> hub -> n1
+hub_8,flooding,1,35,n4,r2,6,True,n2,False,9,8,n4 -> hub -> n2
+hub_8,flooding,1,36,n4,r3,6,True,n3,False,9,8,n4 -> hub -> n3
+hub_8,flooding,1,37,n4,r4,6,True,n4,False,0,1,n4
+hub_8,flooding,1,38,n4,r5,6,True,n5,False,9,8,n4 -> hub -> n5
+hub_8,flooding,1,39,n4,r6,6,True,n6,False,9,8,n4 -> hub -> n6
+hub_8,flooding,1,40,n4,r7,6,True,n7,False,9,8,n4 -> hub -> n7
+hub_8,flooding,1,41,n5,indice,6,True,hub,False,2,2,n5 -> hub
+hub_8,flooding,1,42,n5,r1,6,True,n1,False,9,8,n5 -> hub -> n1
+hub_8,flooding,1,43,n5,r2,6,True,n2,False,9,8,n5 -> hub -> n2
+hub_8,flooding,1,44,n5,r3,6,True,n3,False,9,8,n5 -> hub -> n3
+hub_8,flooding,1,45,n5,r4,6,True,n4,False,9,8,n5 -> hub -> n4
+hub_8,flooding,1,46,n5,r5,6,True,n5,False,0,1,n5
+hub_8,flooding,1,47,n5,r6,6,True,n6,False,9,8,n5 -> hub -> n6
+hub_8,flooding,1,48,n5,r7,6,True,n7,False,9,8,n5 -> hub -> n7
+hub_8,flooding,1,49,n6,indice,6,True,hub,False,2,2,n6 -> hub
+hub_8,flooding,1,50,n6,r1,6,True,n1,False,9,8,n6 -> hub -> n1
+hub_8,flooding,1,51,n6,r2,6,True,n2,False,9,8,n6 -> hub -> n2
+hub_8,flooding,1,52,n6,r3,6,True,n3,False,9,8,n6 -> hub -> n3
+hub_8,flooding,1,53,n6,r4,6,True,n4,False,9,8,n6 -> hub -> n4
+hub_8,flooding,1,54,n6,r5,6,True,n5,False,9,8,n6 -> hub -> n5
+hub_8,flooding,1,55,n6,r6,6,True,n6,False,0,1,n6
+hub_8,flooding,1,56,n6,r7,6,True,n7,False,9,8,n6 -> hub -> n7
+hub_8,flooding,1,57,n7,indice,6,True,hub,False,2,2,n7 -> hub
+hub_8,flooding,1,58,n7,r1,6,True,n1,False,9,8,n7 -> hub -> n1
+hub_8,flooding,1,59,n7,r2,6,True,n2,False,9,8,n7 -> hub -> n2
+hub_8,flooding,1,60,n7,r3,6,True,n3,False,9,8,n7 -> hub -> n3
+hub_8,flooding,1,61,n7,r4,6,True,n4,False,9,8,n7 -> hub -> n4
+hub_8,flooding,1,62,n7,r5,6,True,n5,False,9,8,n7 -> hub -> n5
+hub_8,flooding,1,63,n7,r6,6,True,n6,False,9,8,n7 -> hub -> n6
+hub_8,flooding,1,64,n7,r7,6,True,n7,False,0,1,n7
+hub_8,flooding,2,65,hub,indice,6,True,hub,False,0,1,hub
+hub_8,flooding,2,66,hub,r1,6,True,n1,False,8,8,hub -> n1
+hub_8,flooding,2,67,hub,r2,6,True,n2,False,8,8,hub -> n2
+hub_8,flooding,2,68,hub,r3,6,True,n3,False,8,8,hub -> n3
+hub_8,flooding,2,69,hub,r4,6,True,n4,False,8,8,hub -> n4
+hub_8,flooding,2,70,hub,r5,6,True,n5,False,8,8,hub -> n5
+hub_8,flooding,2,71,hub,r6,6,True,n6,False,8,8,hub -> n6
+hub_8,flooding,2,72,hub,r7,6,True,n7,False,8,8,hub -> n7
+hub_8,flooding,2,73,n1,indice,6,True,hub,False,2,2,n1 -> hub
+hub_8,flooding,2,74,n1,r1,6,True,n1,False,0,1,n1
+hub_8,flooding,2,75,n1,r2,6,True,n2,False,9,8,n1 -> hub -> n2
+hub_8,flooding,2,76,n1,r3,6,True,n3,False,9,8,n1 -> hub -> n3
+hub_8,flooding,2,77,n1,r4,6,True,n4,False,9,8,n1 -> hub -> n4
+hub_8,flooding,2,78,n1,r5,6,True,n5,False,9,8,n1 -> hub -> n5
+hub_8,flooding,2,79,n1,r6,6,True,n6,False,9,8,n1 -> hub -> n6
+hub_8,flooding,2,80,n1,r7,6,True,n7,False,9,8,n1 -> hub -> n7
+hub_8,flooding,2,81,n2,indice,6,True,hub,False,2,2,n2 -> hub
+hub_8,flooding,2,82,n2,r1,6,True,n1,False,9,8,n2 -> hub -> n1
+hub_8,flooding,2,83,n2,r2,6,True,n2,False,0,1,n2
+hub_8,flooding,2,84,n2,r3,6,True,n3,False,9,8,n2 -> hub -> n3
+hub_8,flooding,2,85,n2,r4,6,True,n4,False,9,8,n2 -> hub -> n4
+hub_8,flooding,2,86,n2,r5,6,True,n5,False,9,8,n2 -> hub -> n5
+hub_8,flooding,2,87,n2,r6,6,True,n6,False,9,8,n2 -> hub -> n6
+hub_8,flooding,2,88,n2,r7,6,True,n7,False,9,8,n2 -> hub -> n7
+hub_8,flooding,2,89,n3,indice,6,True,hub,False,2,2,n3 -> hub
+hub_8,flooding,2,90,n3,r1,6,True,n1,False,9,8,n3 -> hub -> n1
+hub_8,flooding,2,91,n3,r2,6,True,n2,False,9,8,n3 -> hub -> n2
+hub_8,flooding,2,92,n3,r3,6,True,n3,False,0,1,n3
+hub_8,flooding,2,93,n3,r4,6,True,n4,False,9,8,n3 -> hub -> n4
+hub_8,flooding,2,94,n3,r5,6,True,n5,False,9,8,n3 -> hub -> n5
+hub_8,flooding,2,95,n3,r6,6,True,n6,False,9,8,n3 -> hub -> n6
+hub_8,flooding,2,96,n3,r7,6,True,n7,False,9,8,n3 -> hub -> n7
+hub_8,flooding,2,97,n4,indice,6,True,hub,False,2,2,n4 -> hub
+hub_8,flooding,2,98,n4,r1,6,True,n1,False,9,8,n4 -> hub -> n1
+hub_8,flooding,2,99,n4,r2,6,True,n2,False,9,8,n4 -> hub -> n2
+hub_8,flooding,2,100,n4,r3,6,True,n3,False,9,8,n4 -> hub -> n3
+hub_8,flooding,2,101,n4,r4,6,True,n4,False,0,1,n4
+hub_8,flooding,2,102,n4,r5,6,True,n5,False,9,8,n4 -> hub -> n5
+hub_8,flooding,2,103,n4,r6,6,True,n6,False,9,8,n4 -> hub -> n6
+hub_8,flooding,2,104,n4,r7,6,True,n7,False,9,8,n4 -> hub -> n7
+hub_8,flooding,2,105,n5,indice,6,True,hub,False,2,2,n5 -> hub
+hub_8,flooding,2,106,n5,r1,6,True,n1,False,9,8,n5 -> hub -> n1
+hub_8,flooding,2,107,n5,r2,6,True,n2,False,9,8,n5 -> hub -> n2
+hub_8,flooding,2,108,n5,r3,6,True,n3,False,9,8,n5 -> hub -> n3
+hub_8,flooding,2,109,n5,r4,6,True,n4,False,9,8,n5 -> hub -> n4
+hub_8,flooding,2,110,n5,r5,6,True,n5,False,0,1,n5
+hub_8,flooding,2,111,n5,r6,6,True,n6,False,9,8,n5 -> hub -> n6
+hub_8,flooding,2,112,n5,r7,6,True,n7,False,9,8,n5 -> hub -> n7
+hub_8,flooding,2,113,n6,indice,6,True,hub,False,2,2,n6 -> hub
+hub_8,flooding,2,114,n6,r1,6,True,n1,False,9,8,n6 -> hub -> n1
+hub_8,flooding,2,115,n6,r2,6,True,n2,False,9,8,n6 -> hub -> n2
+hub_8,flooding,2,116,n6,r3,6,True,n3,False,9,8,n6 -> hub -> n3
+hub_8,flooding,2,117,n6,r4,6,True,n4,False,9,8,n6 -> hub -> n4
+hub_8,flooding,2,118,n6,r5,6,True,n5,False,9,8,n6 -> hub -> n5
+hub_8,flooding,2,119,n6,r6,6,True,n6,False,0,1,n6
+hub_8,flooding,2,120,n6,r7,6,True,n7,False,9,8,n6 -> hub -> n7
+hub_8,flooding,2,121,n7,indice,6,True,hub,False,2,2,n7 -> hub
+hub_8,flooding,2,122,n7,r1,6,True,n1,False,9,8,n7 -> hub -> n1
+hub_8,flooding,2,123,n7,r2,6,True,n2,False,9,8,n7 -> hub -> n2
+hub_8,flooding,2,124,n7,r3,6,True,n3,False,9,8,n7 -> hub -> n3
+hub_8,flooding,2,125,n7,r4,6,True,n4,False,9,8,n7 -> hub -> n4
+hub_8,flooding,2,126,n7,r5,6,True,n5,False,9,8,n7 -> hub -> n5
+hub_8,flooding,2,127,n7,r6,6,True,n6,False,9,8,n7 -> hub -> n6
+hub_8,flooding,2,128,n7,r7,6,True,n7,False,0,1,n7
+hub_8,flooding,3,129,hub,indice,6,True,hub,False,0,1,hub
+hub_8,flooding,3,130,hub,r1,6,True,n1,False,8,8,hub -> n1
+hub_8,flooding,3,131,hub,r2,6,True,n2,False,8,8,hub -> n2
+hub_8,flooding,3,132,hub,r3,6,True,n3,False,8,8,hub -> n3
+hub_8,flooding,3,133,hub,r4,6,True,n4,False,8,8,hub -> n4
+hub_8,flooding,3,134,hub,r5,6,True,n5,False,8,8,hub -> n5
+hub_8,flooding,3,135,hub,r6,6,True,n6,False,8,8,hub -> n6
+hub_8,flooding,3,136,hub,r7,6,True,n7,False,8,8,hub -> n7
+hub_8,flooding,3,137,n1,indice,6,True,hub,False,2,2,n1 -> hub
+hub_8,flooding,3,138,n1,r1,6,True,n1,False,0,1,n1
+hub_8,flooding,3,139,n1,r2,6,True,n2,False,9,8,n1 -> hub -> n2
+hub_8,flooding,3,140,n1,r3,6,True,n3,False,9,8,n1 -> hub -> n3
+hub_8,flooding,3,141,n1,r4,6,True,n4,False,9,8,n1 -> hub -> n4
+hub_8,flooding,3,142,n1,r5,6,True,n5,False,9,8,n1 -> hub -> n5
+hub_8,flooding,3,143,n1,r6,6,True,n6,False,9,8,n1 -> hub -> n6
+hub_8,flooding,3,144,n1,r7,6,True,n7,False,9,8,n1 -> hub -> n7
+hub_8,flooding,3,145,n2,indice,6,True,hub,False,2,2,n2 -> hub
+hub_8,flooding,3,146,n2,r1,6,True,n1,False,9,8,n2 -> hub -> n1
+hub_8,flooding,3,147,n2,r2,6,True,n2,False,0,1,n2
+hub_8,flooding,3,148,n2,r3,6,True,n3,False,9,8,n2 -> hub -> n3
+hub_8,flooding,3,149,n2,r4,6,True,n4,False,9,8,n2 -> hub -> n4
+hub_8,flooding,3,150,n2,r5,6,True,n5,False,9,8,n2 -> hub -> n5
+hub_8,flooding,3,151,n2,r6,6,True,n6,False,9,8,n2 -> hub -> n6
+hub_8,flooding,3,152,n2,r7,6,True,n7,False,9,8,n2 -> hub -> n7
+hub_8,flooding,3,153,n3,indice,6,True,hub,False,2,2,n3 -> hub
+hub_8,flooding,3,154,n3,r1,6,True,n1,False,9,8,n3 -> hub -> n1
+hub_8,flooding,3,155,n3,r2,6,True,n2,False,9,8,n3 -> hub -> n2
+hub_8,flooding,3,156,n3,r3,6,True,n3,False,0,1,n3
+hub_8,flooding,3,157,n3,r4,6,True,n4,False,9,8,n3 -> hub -> n4
+hub_8,flooding,3,158,n3,r5,6,True,n5,False,9,8,n3 -> hub -> n5
+hub_8,flooding,3,159,n3,r6,6,True,n6,False,9,8,n3 -> hub -> n6
+hub_8,flooding,3,160,n3,r7,6,True,n7,False,9,8,n3 -> hub -> n7
+hub_8,flooding,3,161,n4,indice,6,True,hub,False,2,2,n4 -> hub
+hub_8,flooding,3,162,n4,r1,6,True,n1,False,9,8,n4 -> hub -> n1
+hub_8,flooding,3,163,n4,r2,6,True,n2,False,9,8,n4 -> hub -> n2
+hub_8,flooding,3,164,n4,r3,6,True,n3,False,9,8,n4 -> hub -> n3
+hub_8,flooding,3,165,n4,r4,6,True,n4,False,0,1,n4
+hub_8,flooding,3,166,n4,r5,6,True,n5,False,9,8,n4 -> hub -> n5
+hub_8,flooding,3,167,n4,r6,6,True,n6,False,9,8,n4 -> hub -> n6
+hub_8,flooding,3,168,n4,r7,6,True,n7,False,9,8,n4 -> hub -> n7
+hub_8,flooding,3,169,n5,indice,6,True,hub,False,2,2,n5 -> hub
+hub_8,flooding,3,170,n5,r1,6,True,n1,False,9,8,n5 -> hub -> n1
+hub_8,flooding,3,171,n5,r2,6,True,n2,False,9,8,n5 -> hub -> n2
+hub_8,flooding,3,172,n5,r3,6,True,n3,False,9,8,n5 -> hub -> n3
+hub_8,flooding,3,173,n5,r4,6,True,n4,False,9,8,n5 -> hub -> n4
+hub_8,flooding,3,174,n5,r5,6,True,n5,False,0,1,n5
+hub_8,flooding,3,175,n5,r6,6,True,n6,False,9,8,n5 -> hub -> n6
+hub_8,flooding,3,176,n5,r7,6,True,n7,False,9,8,n5 -> hub -> n7
+hub_8,flooding,3,177,n6,indice,6,True,hub,False,2,2,n6 -> hub
+hub_8,flooding,3,178,n6,r1,6,True,n1,False,9,8,n6 -> hub -> n1
+hub_8,flooding,3,179,n6,r2,6,True,n2,False,9,8,n6 -> hub -> n2
+hub_8,flooding,3,180,n6,r3,6,True,n3,False,9,8,n6 -> hub -> n3
+hub_8,flooding,3,181,n6,r4,6,True,n4,False,9,8,n6 -> hub -> n4
+hub_8,flooding,3,182,n6,r5,6,True,n5,False,9,8,n6 -> hub -> n5
+hub_8,flooding,3,183,n6,r6,6,True,n6,False,0,1,n6
+hub_8,flooding,3,184,n6,r7,6,True,n7,False,9,8,n6 -> hub -> n7
+hub_8,flooding,3,185,n7,indice,6,True,hub,False,2,2,n7 -> hub
+hub_8,flooding,3,186,n7,r1,6,True,n1,False,9,8,n7 -> hub -> n1
+hub_8,flooding,3,187,n7,r2,6,True,n2,False,9,8,n7 -> hub -> n2
+hub_8,flooding,3,188,n7,r3,6,True,n3,False,9,8,n7 -> hub -> n3
+hub_8,flooding,3,189,n7,r4,6,True,n4,False,9,8,n7 -> hub -> n4
+hub_8,flooding,3,190,n7,r5,6,True,n5,False,9,8,n7 -> hub -> n5
+hub_8,flooding,3,191,n7,r6,6,True,n6,False,9,8,n7 -> hub -> n6
+hub_8,flooding,3,192,n7,r7,6,True,n7,False,0,1,n7
+hub_8,informed_flooding,1,1,hub,indice,6,True,hub,False,0,1,hub
+hub_8,informed_flooding,1,2,hub,r1,6,True,n1,False,8,8,hub -> n1
+hub_8,informed_flooding,1,3,hub,r2,6,True,n2,False,8,8,hub -> n2
+hub_8,informed_flooding,1,4,hub,r3,6,True,n3,False,8,8,hub -> n3
+hub_8,informed_flooding,1,5,hub,r4,6,True,n4,False,8,8,hub -> n4
+hub_8,informed_flooding,1,6,hub,r5,6,True,n5,False,8,8,hub -> n5
+hub_8,informed_flooding,1,7,hub,r6,6,True,n6,False,8,8,hub -> n6
+hub_8,informed_flooding,1,8,hub,r7,6,True,n7,False,8,8,hub -> n7
+hub_8,informed_flooding,1,9,n1,indice,6,True,hub,False,2,2,n1 -> hub
+hub_8,informed_flooding,1,10,n1,r1,6,True,n1,False,0,1,n1
+hub_8,informed_flooding,1,11,n1,r2,6,True,n2,True,2,2,n1 -> hub
+hub_8,informed_flooding,1,12,n1,r3,6,True,n3,True,2,2,n1 -> hub
+hub_8,informed_flooding,1,13,n1,r4,6,True,n4,True,2,2,n1 -> hub
+hub_8,informed_flooding,1,14,n1,r5,6,True,n5,True,2,2,n1 -> hub
+hub_8,informed_flooding,1,15,n1,r6,6,True,n6,True,2,2,n1 -> hub
+hub_8,informed_flooding,1,16,n1,r7,6,True,n7,True,2,2,n1 -> hub
+hub_8,informed_flooding,1,17,n2,indice,6,True,hub,False,2,2,n2 -> hub
+hub_8,informed_flooding,1,18,n2,r1,6,True,n1,True,2,2,n2 -> hub
+hub_8,informed_flooding,1,19,n2,r2,6,True,n2,False,0,1,n2
+hub_8,informed_flooding,1,20,n2,r3,6,True,n3,True,2,2,n2 -> hub
+hub_8,informed_flooding,1,21,n2,r4,6,True,n4,True,2,2,n2 -> hub
+hub_8,informed_flooding,1,22,n2,r5,6,True,n5,True,2,2,n2 -> hub
+hub_8,informed_flooding,1,23,n2,r6,6,True,n6,True,2,2,n2 -> hub
+hub_8,informed_flooding,1,24,n2,r7,6,True,n7,True,2,2,n2 -> hub
+hub_8,informed_flooding,1,25,n3,indice,6,True,hub,False,2,2,n3 -> hub
+hub_8,informed_flooding,1,26,n3,r1,6,True,n1,True,2,2,n3 -> hub
+hub_8,informed_flooding,1,27,n3,r2,6,True,n2,True,2,2,n3 -> hub
+hub_8,informed_flooding,1,28,n3,r3,6,True,n3,False,0,1,n3
+hub_8,informed_flooding,1,29,n3,r4,6,True,n4,True,2,2,n3 -> hub
+hub_8,informed_flooding,1,30,n3,r5,6,True,n5,True,2,2,n3 -> hub
+hub_8,informed_flooding,1,31,n3,r6,6,True,n6,True,2,2,n3 -> hub
+hub_8,informed_flooding,1,32,n3,r7,6,True,n7,True,2,2,n3 -> hub
+hub_8,informed_flooding,1,33,n4,indice,6,True,hub,False,2,2,n4 -> hub
+hub_8,informed_flooding,1,34,n4,r1,6,True,n1,True,2,2,n4 -> hub
+hub_8,informed_flooding,1,35,n4,r2,6,True,n2,True,2,2,n4 -> hub
+hub_8,informed_flooding,1,36,n4,r3,6,True,n3,True,2,2,n4 -> hub
+hub_8,informed_flooding,1,37,n4,r4,6,True,n4,False,0,1,n4
+hub_8,informed_flooding,1,38,n4,r5,6,True,n5,True,2,2,n4 -> hub
+hub_8,informed_flooding,1,39,n4,r6,6,True,n6,True,2,2,n4 -> hub
+hub_8,informed_flooding,1,40,n4,r7,6,True,n7,True,2,2,n4 -> hub
+hub_8,informed_flooding,1,41,n5,indice,6,True,hub,False,2,2,n5 -> hub
+hub_8,informed_flooding,1,42,n5,r1,6,True,n1,True,2,2,n5 -> hub
+hub_8,informed_flooding,1,43,n5,r2,6,True,n2,True,2,2,n5 -> hub
+hub_8,informed_flooding,1,44,n5,r3,6,True,n3,True,2,2,n5 -> hub
+hub_8,informed_flooding,1,45,n5,r4,6,True,n4,True,2,2,n5 -> hub
+hub_8,informed_flooding,1,46,n5,r5,6,True,n5,False,0,1,n5
+hub_8,informed_flooding,1,47,n5,r6,6,True,n6,True,2,2,n5 -> hub
+hub_8,informed_flooding,1,48,n5,r7,6,True,n7,True,2,2,n5 -> hub
+hub_8,informed_flooding,1,49,n6,indice,6,True,hub,False,2,2,n6 -> hub
+hub_8,informed_flooding,1,50,n6,r1,6,True,n1,True,2,2,n6 -> hub
+hub_8,informed_flooding,1,51,n6,r2,6,True,n2,True,2,2,n6 -> hub
+hub_8,informed_flooding,1,52,n6,r3,6,True,n3,True,2,2,n6 -> hub
+hub_8,informed_flooding,1,53,n6,r4,6,True,n4,True,2,2,n6 -> hub
+hub_8,informed_flooding,1,54,n6,r5,6,True,n5,True,2,2,n6 -> hub
+hub_8,informed_flooding,1,55,n6,r6,6,True,n6,False,0,1,n6
+hub_8,informed_flooding,1,56,n6,r7,6,True,n7,True,2,2,n6 -> hub
+hub_8,informed_flooding,1,57,n7,indice,6,True,hub,False,2,2,n7 -> hub
+hub_8,informed_flooding,1,58,n7,r1,6,True,n1,True,2,2,n7 -> hub
+hub_8,informed_flooding,1,59,n7,r2,6,True,n2,True,2,2,n7 -> hub
+hub_8,informed_flooding,1,60,n7,r3,6,True,n3,True,2,2,n7 -> hub
+hub_8,informed_flooding,1,61,n7,r4,6,True,n4,True,2,2,n7 -> hub
+hub_8,informed_flooding,1,62,n7,r5,6,True,n5,True,2,2,n7 -> hub
+hub_8,informed_flooding,1,63,n7,r6,6,True,n6,True,2,2,n7 -> hub
+hub_8,informed_flooding,1,64,n7,r7,6,True,n7,False,0,1,n7
+hub_8,informed_flooding,2,65,hub,indice,6,True,hub,False,0,1,hub
+hub_8,informed_flooding,2,66,hub,r1,6,True,n1,True,0,1,hub
+hub_8,informed_flooding,2,67,hub,r2,6,True,n2,True,0,1,hub
+hub_8,informed_flooding,2,68,hub,r3,6,True,n3,True,0,1,hub
+hub_8,informed_flooding,2,69,hub,r4,6,True,n4,True,0,1,hub
+hub_8,informed_flooding,2,70,hub,r5,6,True,n5,True,0,1,hub
+hub_8,informed_flooding,2,71,hub,r6,6,True,n6,True,0,1,hub
+hub_8,informed_flooding,2,72,hub,r7,6,True,n7,True,0,1,hub
+hub_8,informed_flooding,2,73,n1,indice,6,True,hub,True,0,1,n1
+hub_8,informed_flooding,2,74,n1,r1,6,True,n1,False,0,1,n1
+hub_8,informed_flooding,2,75,n1,r2,6,True,n2,True,0,1,n1
+hub_8,informed_flooding,2,76,n1,r3,6,True,n3,True,0,1,n1
+hub_8,informed_flooding,2,77,n1,r4,6,True,n4,True,0,1,n1
+hub_8,informed_flooding,2,78,n1,r5,6,True,n5,True,0,1,n1
+hub_8,informed_flooding,2,79,n1,r6,6,True,n6,True,0,1,n1
+hub_8,informed_flooding,2,80,n1,r7,6,True,n7,True,0,1,n1
+hub_8,informed_flooding,2,81,n2,indice,6,True,hub,True,0,1,n2
+hub_8,informed_flooding,2,82,n2,r1,6,True,n1,True,0,1,n2
+hub_8,informed_flooding,2,83,n2,r2,6,True,n2,False,0,1,n2
+hub_8,informed_flooding,2,84,n2,r3,6,True,n3,True,0,1,n2
+hub_8,informed_flooding,2,85,n2,r4,6,True,n4,True,0,1,n2
+hub_8,informed_flooding,2,86,n2,r5,6,True,n5,True,0,1,n2
+hub_8,informed_flooding,2,87,n2,r6,6,True,n6,True,0,1,n2
+hub_8,informed_flooding,2,88,n2,r7,6,True,n7,True,0,1,n2
+hub_8,informed_flooding,2,89,n3,indice,6,True,hub,True,0,1,n3
+hub_8,informed_flooding,2,90,n3,r1,6,True,n1,True,0,1,n3
+hub_8,informed_flooding,2,91,n3,r2,6,True,n2,True,0,1,n3
+hub_8,informed_flooding,2,92,n3,r3,6,True,n3,False,0,1,n3
+hub_8,informed_flooding,2,93,n3,r4,6,True,n4,True,0,1,n3
+hub_8,informed_flooding,2,94,n3,r5,6,True,n5,True,0,1,n3
+hub_8,informed_flooding,2,95,n3,r6,6,True,n6,True,0,1,n3
+hub_8,informed_flooding,2,96,n3,r7,6,True,n7,True,0,1,n3
+hub_8,informed_flooding,2,97,n4,indice,6,True,hub,True,0,1,n4
+hub_8,informed_flooding,2,98,n4,r1,6,True,n1,True,0,1,n4
+hub_8,informed_flooding,2,99,n4,r2,6,True,n2,True,0,1,n4
+hub_8,informed_flooding,2,100,n4,r3,6,True,n3,True,0,1,n4
+hub_8,informed_flooding,2,101,n4,r4,6,True,n4,False,0,1,n4
+hub_8,informed_flooding,2,102,n4,r5,6,True,n5,True,0,1,n4
+hub_8,informed_flooding,2,103,n4,r6,6,True,n6,True,0,1,n4
+hub_8,informed_flooding,2,104,n4,r7,6,True,n7,True,0,1,n4
+hub_8,informed_flooding,2,105,n5,indice,6,True,hub,True,0,1,n5
+hub_8,informed_flooding,2,106,n5,r1,6,True,n1,True,0,1,n5
+hub_8,informed_flooding,2,107,n5,r2,6,True,n2,True,0,1,n5
+hub_8,informed_flooding,2,108,n5,r3,6,True,n3,True,0,1,n5
+hub_8,informed_flooding,2,109,n5,r4,6,True,n4,True,0,1,n5
+hub_8,informed_flooding,2,110,n5,r5,6,True,n5,False,0,1,n5
+hub_8,informed_flooding,2,111,n5,r6,6,True,n6,True,0,1,n5
+hub_8,informed_flooding,2,112,n5,r7,6,True,n7,True,0,1,n5
+hub_8,informed_flooding,2,113,n6,indice,6,True,hub,True,0,1,n6
+hub_8,informed_flooding,2,114,n6,r1,6,True,n1,True,0,1,n6
+hub_8,informed_flooding,2,115,n6,r2,6,True,n2,True,0,1,n6
+hub_8,informed_flooding,2,116,n6,r3,6,True,n3,True,0,1,n6
+hub_8,informed_flooding,2,117,n6,r4,6,True,n4,True,0,1,n6
+hub_8,informed_flooding,2,118,n6,r5,6,True,n5,True,0,1,n6
+hub_8,informed_flooding,2,119,n6,r6,6,True,n6,False,0,1,n6
+hub_8,informed_flooding,2,120,n6,r7,6,True,n7,True,0,1,n6
+hub_8,informed_flooding,2,121,n7,indice,6,True,hub,True,0,1,n7
+hub_8,informed_flooding,2,122,n7,r1,6,True,n1,True,0,1,n7
+hub_8,informed_flooding,2,123,n7,r2,6,True,n2,True,0,1,n7
+hub_8,informed_flooding,2,124,n7,r3,6,True,n3,True,0,1,n7
+hub_8,informed_flooding,2,125,n7,r4,6,True,n4,True,0,1,n7
+hub_8,informed_flooding,2,126,n7,r5,6,True,n5,True,0,1,n7
+hub_8,informed_flooding,2,127,n7,r6,6,True,n6,True,0,1,n7
+hub_8,informed_flooding,2,128,n7,r7,6,True,n7,False,0,1,n7
+hub_8,informed_flooding,3,129,hub,indice,6,True,hub,False,0,1,hub
+hub_8,informed_flooding,3,130,hub,r1,6,True,n1,True,0,1,hub
+hub_8,informed_flooding,3,131,hub,r2,6,True,n2,True,0,1,hub
+hub_8,informed_flooding,3,132,hub,r3,6,True,n3,True,0,1,hub
+hub_8,informed_flooding,3,133,hub,r4,6,True,n4,True,0,1,hub
+hub_8,informed_flooding,3,134,hub,r5,6,True,n5,True,0,1,hub
+hub_8,informed_flooding,3,135,hub,r6,6,True,n6,True,0,1,hub
+hub_8,informed_flooding,3,136,hub,r7,6,True,n7,True,0,1,hub
+hub_8,informed_flooding,3,137,n1,indice,6,True,hub,True,0,1,n1
+hub_8,informed_flooding,3,138,n1,r1,6,True,n1,False,0,1,n1
+hub_8,informed_flooding,3,139,n1,r2,6,True,n2,True,0,1,n1
+hub_8,informed_flooding,3,140,n1,r3,6,True,n3,True,0,1,n1
+hub_8,informed_flooding,3,141,n1,r4,6,True,n4,True,0,1,n1
+hub_8,informed_flooding,3,142,n1,r5,6,True,n5,True,0,1,n1
+hub_8,informed_flooding,3,143,n1,r6,6,True,n6,True,0,1,n1
+hub_8,informed_flooding,3,144,n1,r7,6,True,n7,True,0,1,n1
+hub_8,informed_flooding,3,145,n2,indice,6,True,hub,True,0,1,n2
+hub_8,informed_flooding,3,146,n2,r1,6,True,n1,True,0,1,n2
+hub_8,informed_flooding,3,147,n2,r2,6,True,n2,False,0,1,n2
+hub_8,informed_flooding,3,148,n2,r3,6,True,n3,True,0,1,n2
+hub_8,informed_flooding,3,149,n2,r4,6,True,n4,True,0,1,n2
+hub_8,informed_flooding,3,150,n2,r5,6,True,n5,True,0,1,n2
+hub_8,informed_flooding,3,151,n2,r6,6,True,n6,True,0,1,n2
+hub_8,informed_flooding,3,152,n2,r7,6,True,n7,True,0,1,n2
+hub_8,informed_flooding,3,153,n3,indice,6,True,hub,True,0,1,n3
+hub_8,informed_flooding,3,154,n3,r1,6,True,n1,True,0,1,n3
+hub_8,informed_flooding,3,155,n3,r2,6,True,n2,True,0,1,n3
+hub_8,informed_flooding,3,156,n3,r3,6,True,n3,False,0,1,n3
+hub_8,informed_flooding,3,157,n3,r4,6,True,n4,True,0,1,n3
+hub_8,informed_flooding,3,158,n3,r5,6,True,n5,True,0,1,n3
+hub_8,informed_flooding,3,159,n3,r6,6,True,n6,True,0,1,n3
+hub_8,informed_flooding,3,160,n3,r7,6,True,n7,True,0,1,n3
+hub_8,informed_flooding,3,161,n4,indice,6,True,hub,True,0,1,n4
+hub_8,informed_flooding,3,162,n4,r1,6,True,n1,True,0,1,n4
+hub_8,informed_flooding,3,163,n4,r2,6,True,n2,True,0,1,n4
+hub_8,informed_flooding,3,164,n4,r3,6,True,n3,True,0,1,n4
+hub_8,informed_flooding,3,165,n4,r4,6,True,n4,False,0,1,n4
+hub_8,informed_flooding,3,166,n4,r5,6,True,n5,True,0,1,n4
+hub_8,informed_flooding,3,167,n4,r6,6,True,n6,True,0,1,n4
+hub_8,informed_flooding,3,168,n4,r7,6,True,n7,True,0,1,n4
+hub_8,informed_flooding,3,169,n5,indice,6,True,hub,True,0,1,n5
+hub_8,informed_flooding,3,170,n5,r1,6,True,n1,True,0,1,n5
+hub_8,informed_flooding,3,171,n5,r2,6,True,n2,True,0,1,n5
+hub_8,informed_flooding,3,172,n5,r3,6,True,n3,True,0,1,n5
+hub_8,informed_flooding,3,173,n5,r4,6,True,n4,True,0,1,n5
+hub_8,informed_flooding,3,174,n5,r5,6,True,n5,False,0,1,n5
+hub_8,informed_flooding,3,175,n5,r6,6,True,n6,True,0,1,n5
+hub_8,informed_flooding,3,176,n5,r7,6,True,n7,True,0,1,n5
+hub_8,informed_flooding,3,177,n6,indice,6,True,hub,True,0,1,n6
+hub_8,informed_flooding,3,178,n6,r1,6,True,n1,True,0,1,n6
+hub_8,informed_flooding,3,179,n6,r2,6,True,n2,True,0,1,n6
+hub_8,informed_flooding,3,180,n6,r3,6,True,n3,True,0,1,n6
+hub_8,informed_flooding,3,181,n6,r4,6,True,n4,True,0,1,n6
+hub_8,informed_flooding,3,182,n6,r5,6,True,n5,True,0,1,n6
+hub_8,informed_flooding,3,183,n6,r6,6,True,n6,False,0,1,n6
+hub_8,informed_flooding,3,184,n6,r7,6,True,n7,True,0,1,n6
+hub_8,informed_flooding,3,185,n7,indice,6,True,hub,True,0,1,n7
+hub_8,informed_flooding,3,186,n7,r1,6,True,n1,True,0,1,n7
+hub_8,informed_flooding,3,187,n7,r2,6,True,n2,True,0,1,n7
+hub_8,informed_flooding,3,188,n7,r3,6,True,n3,True,0,1,n7
+hub_8,informed_flooding,3,189,n7,r4,6,True,n4,True,0,1,n7
+hub_8,informed_flooding,3,190,n7,r5,6,True,n5,True,0,1,n7
+hub_8,informed_flooding,3,191,n7,r6,6,True,n6,True,0,1,n7
+hub_8,informed_flooding,3,192,n7,r7,6,True,n7,False,0,1,n7

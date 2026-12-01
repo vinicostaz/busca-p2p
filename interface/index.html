@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demonstração visual de flooding, random walk, cache e backtracking em redes P2P.">
+  <title>Busca P2P — Laboratório visual</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">P2P</span><div><span class="eyebrow">COMPUTAÇÃO DISTRIBUÍDA</span><h1>Laboratório de busca</h1></div></div>
+    <span class="header-note">Uma rede. Diferentes caminhos.</span>
+  </header>
+
+  <main>
+    <div id="error" class="error" role="alert" hidden></div>
+    <div class="workspace">
+      <aside class="panel controls">
+        <div class="panel-heading"><h2>Configure a busca</h2><p>Escolha o cenário e acompanhe a propagação.</p></div>
+        <form id="search-form">
+          <fieldset id="configuration" disabled>
+            <label for="scenario">Topologia</label>
+            <select id="scenario" name="scenario"></select>
+            <p id="scenario-description" class="field-help"></p>
+
+            <label for="origin">Nó de origem</label>
+            <select id="origin" name="origin"></select>
+            <p class="field-help">Ou clique em um nó no desenho.</p>
+
+            <label for="resource">Recurso procurado</label>
+            <select id="resource" name="resource"></select>
+
+            <label for="algorithm">Algoritmo</label>
+            <select id="algorithm" name="algorithm">
+              <option value="flooding">Flooding</option>
+              <option value="informed_flooding">Flooding informado</option>
+              <option value="random_walk">Random walk</option>
+              <option value="informed_random_walk">Random walk informado</option>
+            </select>
+            <p id="algorithm-description" class="field-help">Envia a consulta aos vizinhos, sem consultar o cache.</p>
+
+            <label for="ttl">TTL <span class="label-note">máximo de saltos</span></label>
+            <input id="ttl" name="ttl" type="number" min="0" max="50" step="1" value="4" required>
+            <div id="random-settings" hidden>
+              <label for="seed">Semente <span class="label-note">opcional</span></label>
+              <input id="seed" type="number" step="1" placeholder="Aleatória" value="42">
+            </div>
+            <label class="checkbox-label" for="backtracking"><input id="backtracking" type="checkbox" checked> Ativar backtracking</label>
+            <p id="backtracking-description" class="field-help">Se a busca falhar, as informações retornam à origem.</p>
+          </fieldset>
+          <button id="search" class="button primary full" type="submit" disabled>Executar busca</button>
+        </form>
+        <div class="secondary-actions">
+          <button id="repeat" class="button secondary" type="button" disabled>Repetir busca</button>
+          <button id="clear-cache" class="button text-button" type="button" disabled>Limpar cache</button>
+        </div>
+        <div class="tip"><strong>Experimente repetir</strong><p>Uma busca informada aprende a localização. Repita a consulta e observe a diferença nas mensagens.</p></div>
+      </aside>
+
+      <section class="panel network-panel" aria-labelledby="network-title">
+        <div class="network-heading"><div><h2 id="network-title">Rede P2P</h2><p id="network-description">Carregando os cenários…</p></div><span id="status" class="status">Preparando</span></div>
+        <div class="metrics">
+          <div><span>Mensagens</span><strong id="messages">0</strong></div>
+          <div><span>Nós envolvidos</span><strong id="involved">0</strong></div>
+          <div><span>Cache hit</span><strong id="cache-hit" class="metric-text">—</strong></div>
+          <div><span>Proprietário</span><strong id="owner" class="metric-text">—</strong></div>
+        </div>
+        <div class="message-breakdown"><span><i class="query-color"></i>Consultas <b id="query-count">0</b></span><span><i class="response-color"></i>Respostas <b id="response-count">0</b></span><span><i class="backtrack-color"></i>Retornos <b id="backtrack-count">0</b></span></div>
+        <div class="graph-container"><svg id="graph" viewBox="0 0 760 560" aria-label="Rede de peers. Selecione um nó para usá-lo como origem."></svg></div>
+        <div class="legend" aria-label="Legenda da rede">
+          <span><i class="legend-dot origin-dot"></i>Origem</span>
+          <span><i class="legend-dot visited-dot"></i>Envolvido</span>
+          <span><i class="legend-dot resource-dot"></i>Possui recurso</span>
+          <span><i class="legend-line query-line"></i>Busca</span>
+          <span><i class="legend-line response-line"></i>Resposta</span>
+          <span><i class="legend-line backtrack-line"></i>Backtracking</span>
+        </div>
+        <div class="playback">
+          <div class="playback-buttons"><button id="pause" class="button small" disabled>Pausar</button><button id="step" class="button small" disabled>Próximo passo</button><button id="finish" class="button small" disabled>Concluir</button></div>
+          <label for="speed">Velocidade <select id="speed"><option value="1100">Lenta</option><option value="650" selected>Normal</option><option value="260">Rápida</option></select></label>
+        </div>
+        <div class="timeline"><div id="timeline-fill"></div></div>
+        <div id="result-description" class="result-description" aria-live="polite">Pronto para iniciar. Cada conexão representa uma ligação entre dois peers.</div>
+      </section>
+
+      <aside class="panel inspector" aria-labelledby="inspector-title">
+        <div class="panel-heading"><span class="eyebrow">NÓ SELECIONADO</span><h2 id="inspector-title">—</h2><p id="node-neighbors"></p></div>
+        <h3>Recursos locais</h3><div id="local-resources" class="chips"></div>
+        <h3>Cache de localização</h3><div id="node-cache" class="cache-list"></div>
+        <p class="field-help">O cache associa um recurso ao peer que o armazena. A resposta ensina essa localização aos nós do caminho.</p>
+        <div class="inspector-note"><strong>TTL e novas tentativas</strong><p>Com backtracking, TTL limita a profundidade de cada caminho. Ao voltar, a busca tenta os vizinhos restantes. Idas e voltas contam como mensagens.</p></div>
+      </aside>
+    </div>
+
+    <details class="panel activity"><summary><span>Registro da busca</span><span id="event-progress" class="muted">Nenhuma busca iniciada</span></summary><ol id="event-log" class="event-log"><li class="empty">As mensagens aparecerão aqui durante a execução.</li></ol></details>
+
+    <section class="panel history" aria-labelledby="history-title"><div class="section-heading"><h2 id="history-title">Compare suas buscas</h2><span class="muted">Últimas 10 execuções desta página</span></div><div class="table-scroll"><table><thead><tr><th>Cenário</th><th>Algoritmo</th><th>Busca</th><th>TTL</th><th>Resultado</th><th>Mensagens</th><th>Retornos</th><th>Nós</th><th>Cache</th></tr></thead><tbody id="history-body"><tr><td colspan="9" class="empty">Execute uma busca para começar a comparação.</td></tr></tbody></table></div></section>
+    <footer>Simulação local em memória. Consultas, respostas e retornos são contabilizados. O cache permanece por cenário enquanto este servidor estiver ativo.</footer>
+  </main>
+</body>
+</html>

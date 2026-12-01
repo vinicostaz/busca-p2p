@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Média de nós envolvidos por busca">
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#1F2933}
+.title{font-size:24px;font-weight:700}
+.axis{font-size:13px}
+.label{font-size:14px;font-weight:600}
+.value{font-size:13px;font-weight:700}
+.legend{font-size:14px}
+</style>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="480.0" y="36" text-anchor="middle" class="title">Média de nós envolvidos por busca</text>
+<line x1="92" y1="448.0" x2="924" y2="448.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="80" y="452.0" text-anchor="end" class="axis">0.0</text>
+<line x1="92" y1="373.6" x2="924" y2="373.6" stroke="#E5E7EB" stroke-width="1"/>
+<text x="80" y="377.6" text-anchor="end" class="axis">1.5</text>
+<line x1="92" y1="299.2" x2="924" y2="299.2" stroke="#E5E7EB" stroke-width="1"/>
+<text x="80" y="303.2" text-anchor="end" class="axis">3.0</text>
+<line x1="92" y1="224.8" x2="924" y2="224.8" stroke="#E5E7EB" stroke-width="1"/>
+<text x="80" y="228.8" text-anchor="end" class="axis">4.5</text>
+<line x1="92" y1="150.4" x2="924" y2="150.4" stroke="#E5E7EB" stroke-width="1"/>
+<text x="80" y="154.4" text-anchor="end" class="axis">6.0</text>
+<line x1="92" y1="76.0" x2="924" y2="76.0" stroke="#E5E7EB" stroke-width="1"/>
+<text x="80" y="80.0" text-anchor="end" class="axis">7.4</text>
+<line x1="92" y1="76" x2="92" y2="448" stroke="#66788A" stroke-width="1"/>
+<line x1="92" y1="448" x2="924" y2="448" stroke="#66788A" stroke-width="1"/>
+<text transform="translate(24 262.0) rotate(-90)" text-anchor="middle" class="axis">Nós envolvidos</text>
+<rect x="147.5" y="204.2" width="75.2" height="243.8" rx="3" fill="#233B50"/>
+<text x="185.1" y="196.2" text-anchor="middle" class="value">4.9</text>
+<rect x="230.7" y="369.1" width="75.2" height="78.9" rx="3" fill="#336B87"/>
+<text x="268.3" y="361.1" text-anchor="middle" class="value">1.6</text>
+<text x="230.7" y="476" text-anchor="middle" class="label">Anel</text>
+<rect x="424.8" y="166.7" width="75.2" height="281.3" rx="3" fill="#233B50"/>
+<text x="462.4" y="158.7" text-anchor="middle" class="value">5.6</text>
+<rect x="508.0" y="340.5" width="75.2" height="107.5" rx="3" fill="#336B87"/>
+<text x="545.6" y="332.5" text-anchor="middle" class="value">2.1</text>
+<text x="508.0" y="476" text-anchor="middle" class="label">Malha</text>
+<rect x="702.1" y="124.5" width="75.2" height="323.5" rx="3" fill="#233B50"/>
+<text x="739.7" y="116.5" text-anchor="middle" class="value">6.5</text>
+<rect x="785.3" y="372.5" width="75.2" height="75.5" rx="3" fill="#336B87"/>
+<text x="822.9" y="364.5" text-anchor="middle" class="value">1.5</text>
+<text x="785.3" y="476" text-anchor="middle" class="label">Hub</text>
+<rect x="300.0" y="497" width="18" height="18" rx="2" fill="#233B50"/>
+<text x="326.0" y="511" class="legend">Flooding</text>
+<rect x="550.0" y="497" width="18" height="18" rx="2" fill="#336B87"/>
+<text x="576.0" y="511" class="legend">Flooding informado</text>
+</svg>
